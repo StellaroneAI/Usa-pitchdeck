@@ -15,10 +15,10 @@ import { useSlideDirector } from './utils/slideTransitions';
 import { useMouseFx } from './utils/mouseFx';
 import Stellar3DStage from './components/Stellar3DStage';
 import OverviewSlides from './components/slides/OverviewSlides';
-import UaeMarketSlides from './components/slides/UaeMarketSlides';
-import DubaiFinancialSlides, {
+import UsMarketSlides from './components/slides/UsMarketSlides';
+import UsFinancialSlides, {
   CapitalAllocationState,
-} from './components/slides/DubaiFinancialSlides';
+} from './components/slides/UsFinancialSlides';
 import TermsClosingSlides from './components/slides/TermsClosingSlides';
 import { CHAPTERS, ChapterId, ChapterMeta } from './data/pitchData';
 import {
@@ -30,13 +30,13 @@ import {
 } from './utils/voiceAgent';
 
 const NAV_GROUPS: Array<{
-  label: 'Overview' | 'Team' | 'Products' | 'UAE Market' | 'Financials';
+  label: 'Overview' | 'Team' | 'Products' | 'US Market' | 'Financials';
   target: ChapterId;
 }> = [
   { label: 'Overview', target: 'opening' },
   { label: 'Team', target: 'team' },
   { label: 'Products', target: 'products' },
-  { label: 'UAE Market', target: 'uae-market' },
+  { label: 'US Market', target: 'us-market' },
   { label: 'Financials', target: 'fund-ask' },
 ];
 
@@ -63,8 +63,8 @@ export default function App() {
   const [voiceError, setVoiceError] = useState<string | null>(null);
 
   const [capitalState, setCapitalState] = useState<CapitalAllocationState>({
-    askAmountInrLakhs: 50,
-    dubaiExpansionPct: 44,
+    askAmountUsdK: 250,
+    usExpansionPct: 44,
     infrastructurePct: 36,
     operationalReservesPct: 20,
   });
@@ -272,18 +272,18 @@ export default function App() {
   const fundHeights = useMemo(() => {
     const sum = Math.max(
       1,
-      capitalState.dubaiExpansionPct +
+      capitalState.usExpansionPct +
         capitalState.infrastructurePct +
         capitalState.operationalReservesPct,
     );
-    const askFactor = Math.min(1.25, Math.max(0.45, capitalState.askAmountInrLakhs / 75));
-    const dubai = (capitalState.dubaiExpansionPct / sum) * askFactor;
+    const askFactor = Math.min(1.25, Math.max(0.45, capitalState.askAmountUsdK / 375));
+    const us = (capitalState.usExpansionPct / sum) * askFactor;
     const infra = (capitalState.infrastructurePct / sum) * askFactor;
     const res = (capitalState.operationalReservesPct / sum) * askFactor;
     return [
-      Math.min(1, dubai * 1.45),
+      Math.min(1, us * 1.45),
       Math.min(1, infra * 1.45),
-      Math.min(1, ((dubai + infra) / 2) * 1.3),
+      Math.min(1, ((us + infra) / 2) * 1.3),
       Math.min(1, res * 1.6),
       Math.min(1, askFactor * 0.9),
     ];
@@ -291,7 +291,7 @@ export default function App() {
 
   const handle3DNodeSelect = useCallback(
     (label: string) => {
-      if (label.includes('Enterprise')) jumpToChapter('uae-market');
+      if (label.includes('Enterprise')) jumpToChapter('us-market');
       else if (label.includes('Human Potential')) jumpToChapter('products');
       else if (label.includes('PALAI')) jumpToChapter('focus');
       else if (label.includes('Agentix')) jumpToChapter('products');
@@ -310,17 +310,17 @@ export default function App() {
       return (
         <OverviewSlides
           chapterId={chap.id}
-          askAmountInrLakhs={capitalState.askAmountInrLakhs}
+          askAmountUsdK={capitalState.askAmountUsdK}
           onJumpChapter={(target) => jumpToChapter(target)}
         />
       );
     }
-    if (chap.id === 'uae-market' || chap.id === 'rcm-cyber') {
-      return <UaeMarketSlides chapterId={chap.id} />;
+    if (chap.id === 'us-market' || chap.id === 'rcm-cyber') {
+      return <UsMarketSlides chapterId={chap.id} />;
     }
-    if (chap.id === 'dubai-compliance' || chap.id === 'fund-ask') {
+    if (chap.id === 'us-compliance' || chap.id === 'fund-ask') {
       return (
-        <DubaiFinancialSlides
+        <UsFinancialSlides
           chapterId={chap.id}
           capitalState={capitalState}
           onUpdateCapital={setCapitalState}
@@ -330,7 +330,7 @@ export default function App() {
     return (
       <TermsClosingSlides
         chapterId={chap.id as 'terms-legal' | 'closing'}
-        askAmountInrLakhs={capitalState.askAmountInrLakhs}
+        askAmountUsdK={capitalState.askAmountUsdK}
         onJumpOverview={() => jumpToChapter('opening')}
       />
     );

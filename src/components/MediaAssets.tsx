@@ -1,6 +1,5 @@
 import rcmMetallicImg from '../assets/images/rcm_metallic_emblem_1796687500381.jpg';
 import cyberMetallicImg from '../assets/images/cyber_metallic_emblem_1796687500703.jpg';
-import dubaiBridgeImg from '../assets/images/dubai_bridge_metallic_1796687501672.jpg';
 import captainStellarImg from '../assets/images/captain_stellar_agent_1796687502218.jpg';
 import cybercopImg from '../assets/images/cybercop_agent_avatar_1796687502790.jpg';
 import productPreviewImg from '../assets/images/product_architecture_preview_1796687502613.jpg';
@@ -8,7 +7,6 @@ import productPreviewImg from '../assets/images/product_architecture_preview_179
 export const MEDIA_ASSETS = {
   rcmMetallicImg,
   cyberMetallicImg,
-  dubaiBridgeImg,
   captainStellarImg,
   cybercopImg,
   productPreviewImg,
@@ -30,8 +28,8 @@ export function getProductBackdropMedia(productId: string): {
     case 'agentix-one':
       return {
         heroImg: productPreviewImg,
-        emblemImg: dubaiBridgeImg,
-        caption: 'Merchant AI & Dubai Automation',
+        emblemImg: rcmMetallicImg,
+        caption: 'Merchant AI & US Automation',
       };
     case 't37-command':
       return {
@@ -47,7 +45,7 @@ export function getProductBackdropMedia(productId: string): {
       };
     case 'palai':
       return {
-        heroImg: dubaiBridgeImg,
+        heroImg: rcmMetallicImg,
         emblemImg: rcmMetallicImg,
         caption: 'Phygital Sanctuary & Rehab Lab',
       };

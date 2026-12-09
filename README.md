@@ -1,4 +1,4 @@
-# StellarOne Health — Investor Pitch (Dubai Expansion & Agentic AI)
+# StellarOne Health — Investor Pitch (US Healthcare Expansion & Agentic AI)
 
 Static investor pitch deck. Content, figures and branding are from the original AI Studio deck; the WebGL scene was replaced by a 2D GSAP-animated backdrop.
 

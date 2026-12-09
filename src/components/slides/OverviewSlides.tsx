@@ -31,13 +31,13 @@ import { OrgLogoTile } from '../OrgLogos';
 
 interface OverviewSlidesProps {
   chapterId: 'opening' | 'founders' | 'team' | 'focus' | 'products';
-  askAmountInrLakhs: number;
-  onJumpChapter: (id: 'uae-market' | 'fund-ask' | 'rcm-cyber') => void;
+  askAmountUsdK: number;
+  onJumpChapter: (id: 'us-market' | 'fund-ask' | 'rcm-cyber') => void;
 }
 
 export default function OverviewSlides({
   chapterId,
-  askAmountInrLakhs,
+  askAmountUsdK,
   onJumpChapter,
 }: OverviewSlidesProps) {
   const [layerFilter, setLayerFilter] = useState<string>('All');
@@ -70,17 +70,17 @@ export default function OverviewSlides({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
           <div className="lg:col-span-7 space-y-5">
             <div className="lg:hidden rounded-xl border-2 border-cyan-400/70 bg-[#0D1520] p-5">
-              <div className="text-sm font-semibold uppercase tracking-wider text-cyan-200">The Ask · UAE RCM Seed</div>
-              <div className="mt-1 text-6xl font-mono font-semibold text-cyan-400 tabular-nums">₹{askAmountInrLakhs}L</div>
-              <div className="mt-0.5 text-sm text-slate-300">~AED 220K · ~USD 60K</div>
+              <div className="text-sm font-semibold uppercase tracking-wider text-cyan-200">The Ask · US RCM Seed</div>
+              <div className="mt-1 text-6xl font-mono font-semibold text-cyan-400 tabular-nums">${askAmountUsdK}K</div>
+              <div className="mt-0.5 text-sm text-slate-300">Seed range $100K–$500K</div>
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-semibold tracking-tight text-white leading-[1.12]">
-              Agentic AI for UAE Healthcare RCM &amp; Cyber-Resilient Operations
+              Agentic AI for US Healthcare RCM &amp; Cyber-Resilient Operations
             </h1>
 
             <p className="text-base text-slate-300 leading-relaxed max-w-2xl">
-              StellarOne Health Technologies builds an interconnected ecosystem of autonomous Revenue Cycle Management (RCM) agents, medical coding automation, healthcare cybersecurity, neuro-cognitive wellness apps, and merchant AI—now scaling into Dubai&apos;s mandatory eClaimLink and NABIDH healthcare economy.
+              StellarOne Health Technologies builds an interconnected ecosystem of autonomous Revenue Cycle Management (RCM) agents, medical coding automation, healthcare cybersecurity, neuro-cognitive wellness apps, and merchant AI—now scaling into the US healthcare economy—a $190.4B RCM market (2025) driven by X12 claims, CMS prior-auth mandates and HIPAA security.
             </p>
 
             {/* Updated Traction Snapshot */}
@@ -130,10 +130,10 @@ export default function OverviewSlides({
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <button
                 type="button"
-                onClick={() => onJumpChapter('uae-market')}
+                onClick={() => onJumpChapter('us-market')}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-semibold text-sm hover:bg-emerald-400 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
-                UAE RCM Simulator &amp; Market
+                US RCM Simulator &amp; Market
                 <ArrowUpRight className="w-4 h-4" />
               </button>
               <button
@@ -141,7 +141,7 @@ export default function OverviewSlides({
                 onClick={() => onJumpChapter('fund-ask')}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-white/15 bg-[#0D1520] text-slate-100 font-medium text-sm hover:border-emerald-400/50 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
               >
-                ₹{askAmountInrLakhs}L UAE Expansion Ask
+                ${askAmountUsdK}K US Expansion Ask
               </button>
             </div>
           </div>
@@ -169,38 +169,38 @@ export default function OverviewSlides({
               </div>
               <div className="rounded-xl border border-amber-500/25 bg-[#0A101B] p-2.5 flex flex-col items-center text-center gap-1.5">
                 <img
-                  src={MEDIA_ASSETS.dubaiBridgeImg}
-                  alt="3D metallic Dubai healthcare expansion skyline emblem"
+                  src={MEDIA_ASSETS.rcmMetallicImg}
+                  alt="3D metallic US healthcare RCM expansion emblem"
                   referrerPolicy="no-referrer"
                   className="w-16 h-16 rounded-lg object-cover border border-white/10"
                 />
-                <span className="text-[11px] font-medium text-amber-300">Dubai Bridge</span>
+                <span className="text-[11px] font-medium text-amber-300">US Bridge</span>
               </div>
             </div>
 
             <div className="grid grid-cols-2 gap-3.5">
               <div className="hidden lg:block col-span-2 rounded-xl border-2 border-cyan-400/70 bg-[#0D1520] p-5">
-                <div className="text-sm font-semibold uppercase tracking-wider text-cyan-200">The Ask · UAE RCM Seed</div>
+                <div className="text-sm font-semibold uppercase tracking-wider text-cyan-200">The Ask · US RCM Seed</div>
                 <div className="mt-1 text-6xl sm:text-7xl font-mono font-semibold text-cyan-400 tabular-nums">
-                  ₹{askAmountInrLakhs}L
+                  ${askAmountUsdK}K
                 </div>
-                <div className="mt-0.5 text-xs text-slate-400">~AED 220K · ~USD 60K</div>
+                <div className="mt-0.5 text-xs text-slate-400">Seed range $100K–$500K</div>
               </div>
 
               <div className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-4">
                 <div className="text-xs text-slate-400">RAAVAN Y1 ROI</div>
                 <div className="mt-1.5 text-4xl font-mono font-semibold text-emerald-400 tabular-nums">
-                  117%
+                  272%
                 </div>
-                <div className="mt-0.5 text-xs text-slate-400">5.5-mo payback · 20-FTE</div>
+                <div className="mt-0.5 text-xs text-slate-400">3.2-mo payback · 20-FTE</div>
               </div>
 
               <div className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-4">
-                <div className="text-xs text-slate-400">Middle East RCM</div>
+                <div className="text-xs text-slate-400">US RCM Market</div>
                 <div className="mt-1.5 text-4xl font-mono font-semibold text-white tabular-nums">
-                  $8.32B
+                  $172.24B
                 </div>
-                <div className="mt-0.5 text-xs text-slate-400">2024 → $21.68B by 2033</div>
+                <div className="mt-0.5 text-xs text-slate-400">2024 → $308.2B by 2030</div>
               </div>
 
               <div className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-4">
@@ -426,20 +426,20 @@ export default function OverviewSlides({
             </div>
             <div className="rounded-xl border border-white/10 bg-[#0D1520]/92 p-4 space-y-2.5 text-xs">
               <div className="flex justify-between gap-2 pb-2 border-b border-white/8">
-                <span className="text-slate-300">Middle East RCM (RAAVAN + OneCode)</span>
-                <span className="font-mono text-emerald-400 shrink-0">$8.32B → $21.68B</span>
+                <span className="text-slate-300">US RCM (RAAVAN + OneCode)</span>
+                <span className="font-mono text-emerald-400 shrink-0">$172.24B → $308.2B</span>
               </div>
               <div className="flex justify-between gap-2 pb-2 border-b border-white/8">
-                <span className="text-slate-300">UAE Healthcare RCM Segment</span>
-                <span className="font-mono text-cyan-300 shrink-0">$528M → $880M+</span>
+                <span className="text-slate-300">US Outsourced RCM SAM (derived)</span>
+                <span className="font-mono text-cyan-300 shrink-0">$50.3B → $89.9B</span>
               </div>
               <div className="flex justify-between gap-2 pb-2 border-b border-white/8">
                 <span className="text-slate-300">SMB &amp; Merchant AI (agentix.one)</span>
-                <span className="font-mono text-white shrink-0">$18B+ MENA/India</span>
+                <span className="font-mono text-white shrink-0">Pipeline-led (no TAM claimed)</span>
               </div>
               <div className="flex justify-between gap-2 pb-2 border-b border-white/8">
                 <span className="text-slate-300">Digital Wellness &amp; Telehealth</span>
-                <span className="font-mono text-white shrink-0">$68.5B+ Combined</span>
+                <span className="font-mono text-white shrink-0">US Telehealth $42.5B → $150.1B</span>
               </div>
               <div className="flex justify-between gap-2">
                 <span className="text-slate-300">Wellness &amp; Rehab Tourism (PALAI)</span>
@@ -523,12 +523,12 @@ export default function OverviewSlides({
         emblem: MEDIA_ASSETS.rcmMetallicImg,
         products: 'RAAVAN · OneCode · Easy Med · stellaragents.in',
         flywheel:
-          'Shared healthcare NLP, ICD-10/CPT audit graphs, ABHA/ABDM & Dubai NABIDH/eClaimLink readiness with HIPAA/DPDP-aligned governance.',
-        anchor: 'Primary UAE RCM Revenue Wedge',
+          'Shared healthcare NLP, ICD-10/CPT audit graphs, X12 837/835/278 & HL7 FHIR readiness (CMS-0057-F) with HIPAA/SOC 2-aligned governance.',
+        anchor: 'Primary US RCM Revenue Wedge',
       },
       {
         title: '02. Small Business & Merchant AI',
-        emblem: MEDIA_ASSETS.dubaiBridgeImg,
+        emblem: MEDIA_ASSETS.rcmMetallicImg,
         products: 'Agentix One (agentix.one · Director & Partner: Vaidehi)',
         flywheel:
           'Live commercial AI agents + Zoho CRM/workflow services across 4 active clients, 1 pipeline, 20 shortlisted & 50+ qualified leads.',
@@ -547,7 +547,7 @@ export default function OverviewSlides({
         emblem: MEDIA_ASSETS.productPreviewImg,
         products: 'PALAI Sanctuary · T37 Emergency Command PWA',
         flywheel:
-          'PALAI Vellore Siddha sanctuary (in talks with Tamil Nadu Govt, ring-fenced from UAE fund) + T37 Forest Dept rescue command PWA.',
+          'PALAI Vellore Siddha sanctuary (in talks with Tamil Nadu Govt, ring-fenced from US fund) + T37 Forest Dept rescue command PWA.',
         anchor: 'Phygital Lab & Execution Proof',
       },
     ];
@@ -598,8 +598,8 @@ export default function OverviewSlides({
           <div className="flex items-start gap-2.5">
             <Building2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
             <div>
-              <div className="font-semibold text-white">ADHICS V2 &amp; PDPL</div>
-              <div className="text-slate-400 mt-0.5">Aligned to HIPAA, DPDP India &amp; UAE healthcare cyber laws</div>
+              <div className="font-semibold text-white">HIPAA &amp; SOC 2</div>
+              <div className="text-slate-400 mt-0.5">Aligned to HIPAA Security Rule, SOC 2/HITRUST path &amp; DPDP India</div>
             </div>
           </div>
           <div className="flex items-start gap-2.5">
@@ -851,13 +851,13 @@ export default function OverviewSlides({
 
             <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-cyan-500/25 bg-[#06090F]/85 px-3 py-2 text-xs text-cyan-200">
               <div>
-                <span className="font-semibold text-white">₹50L Dubai Fund Scope: </span>
+                <span className="font-semibold text-white">$250K US Fund Scope: </span>
                 {activeProduct.fundAlignmentNote}
               </div>
               {activeProduct.id === 't37-command' ? (
                 <OrgLogoTile org="tn-forest" compact />
               ) : activeProduct.id === 'raavan' || activeProduct.id === 'onecode' ? (
-                <OrgLogoTile org="dha" compact />
+                <OrgLogoTile org="cms" compact />
               ) : null}
             </div>
           </div>

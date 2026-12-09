@@ -9,53 +9,53 @@ import {
 } from 'lucide-react';
 import {
   DATA_SOURCES,
-  DUBAI_JURISDICTIONS,
   FINANCIAL_PROJECTIONS_BASE,
-  UAE_COMPLIANCE_PILLARS,
-  UAE_SERVICE_PRICING,
+  US_COMPLIANCE_PILLARS,
+  US_ENTITY_OPTIONS,
+  US_SERVICE_PRICING,
 } from '../../data/pitchData';
 import { MEDIA_ASSETS } from '../MediaAssets';
 import { OrgLogoTile } from '../OrgLogos';
 
 export interface CapitalAllocationState {
-  askAmountInrLakhs: number;
-  dubaiExpansionPct: number;
+  askAmountUsdK: number;
+  usExpansionPct: number;
   infrastructurePct: number;
   operationalReservesPct: number;
 }
 
-interface DubaiFinancialSlidesProps {
-  chapterId: 'dubai-compliance' | 'fund-ask';
+interface UsFinancialSlidesProps {
+  chapterId: 'us-compliance' | 'fund-ask';
   capitalState: CapitalAllocationState;
   onUpdateCapital: (updater: (prev: CapitalAllocationState) => CapitalAllocationState) => void;
 }
 
-const INVESTMENT_PRESETS = [25, 50, 75, 100];
+const INVESTMENT_PRESETS = [100, 250, 400, 500];
 
-export default function DubaiFinancialSlides({
+export default function UsFinancialSlides({
   chapterId,
   capitalState,
   onUpdateCapital,
-}: DubaiFinancialSlidesProps) {
-  const [dubaiTab, setDubaiTab] = useState<'jurisdictions' | 'compliance' | 'pricing'>('jurisdictions');
+}: UsFinancialSlidesProps) {
+  const [entityTab, setEntityTab] = useState<'jurisdictions' | 'compliance' | 'pricing'>('jurisdictions');
 
-  if (chapterId === 'dubai-compliance') {
+  if (chapterId === 'us-compliance') {
     return (
       <div className="space-y-5">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="flex items-center gap-3.5">
             <img
-              src={MEDIA_ASSETS.dubaiBridgeImg}
-              alt="3D metallic Dubai registration & expansion emblem"
+              src={MEDIA_ASSETS.rcmMetallicImg}
+              alt="3D metallic US RCM & compliance emblem"
               referrerPolicy="no-referrer"
               className="w-14 h-14 rounded-xl object-cover border border-amber-400/40 shrink-0"
             />
             <div>
               <div className="text-xs text-slate-400">
-                Dubai Expansion Blueprint · Registration, Healthcare Compliance &amp; RCM/Cyber Pricing
+                US Expansion Blueprint · Entity Setup, Healthcare Compliance &amp; RCM/Cyber Pricing
               </div>
               <h2 className="mt-1 text-2xl sm:text-3xl font-semibold text-white">
-                UAE Incorporation Cost, Regulatory Stack &amp; Commercial Pricing
+                US Entity Cost, Regulatory Stack &amp; Commercial Pricing
               </h2>
             </div>
           </div>
@@ -63,20 +63,20 @@ export default function DubaiFinancialSlides({
           <div className="flex items-center gap-1 p-1 rounded-lg bg-[#0D1520] border border-white/10">
             <button
               type="button"
-              onClick={() => setDubaiTab('jurisdictions')}
+              onClick={() => setEntityTab('jurisdictions')}
               className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                dubaiTab === 'jurisdictions'
+                entityTab === 'jurisdictions'
                   ? 'bg-emerald-500 text-slate-950'
                   : 'text-slate-300 hover:text-white'
               }`}
             >
-              Registration Costs
+              Entity Costs
             </button>
             <button
               type="button"
-              onClick={() => setDubaiTab('compliance')}
+              onClick={() => setEntityTab('compliance')}
               className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                dubaiTab === 'compliance'
+                entityTab === 'compliance'
                   ? 'bg-emerald-500 text-slate-950'
                   : 'text-slate-300 hover:text-white'
               }`}
@@ -85,9 +85,9 @@ export default function DubaiFinancialSlides({
             </button>
             <button
               type="button"
-              onClick={() => setDubaiTab('pricing')}
+              onClick={() => setEntityTab('pricing')}
               className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                dubaiTab === 'pricing'
+                entityTab === 'pricing'
                   ? 'bg-emerald-500 text-slate-950'
                   : 'text-slate-300 hover:text-white'
               }`}
@@ -97,9 +97,9 @@ export default function DubaiFinancialSlides({
           </div>
         </div>
 
-        {dubaiTab === 'jurisdictions' && (
+        {entityTab === 'jurisdictions' && (
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
-            {DUBAI_JURISDICTIONS.map((jur) => (
+            {US_ENTITY_OPTIONS.map((jur) => (
               <div
                 key={jur.name}
                 className={`rounded-xl border p-5 space-y-3 ${
@@ -122,34 +122,28 @@ export default function DubaiFinancialSlides({
 
                 <div className="space-y-1.5 pt-2 border-t border-white/10 text-xs">
                   <div className="flex justify-between gap-2">
-                    <span className="text-slate-400">Registration</span>
-                    <span className="font-mono text-slate-200">{jur.registrationFeeAed}</span>
+                    <span className="text-slate-400">Formation</span>
+                    <span className="font-mono text-slate-200">{jur.formationUsd}</span>
                   </div>
                   <div className="flex justify-between gap-2">
-                    <span className="text-slate-400">Annual License</span>
-                    <span className="font-mono text-slate-200">{jur.annualLicenseAed}</span>
+                    <span className="text-slate-400">Annual Compliance</span>
+                    <span className="font-mono text-slate-200">{jur.annualComplianceUsd}</span>
                   </div>
                   <div className="flex justify-between gap-2">
                     <span className="text-slate-400">Office / Desk</span>
-                    <span className="font-mono text-slate-200">{jur.officeDeskAed}</span>
+                    <span className="font-mono text-slate-200">{jur.officeUsd}</span>
                   </div>
                   <div className="flex justify-between gap-2">
-                    <span className="text-slate-400">Est. Card &amp; Visas</span>
-                    <span className="font-mono text-slate-200">{jur.visaSetupAed}</span>
+                    <span className="text-slate-400">Staffing &amp; Immigration</span>
+                    <span className="font-mono text-slate-200">{jur.staffAndVisaUsd}</span>
                   </div>
                 </div>
 
                 <div className="rounded-lg bg-[#06090F] border border-white/10 p-3 flex items-center justify-between">
                   <div>
-                    <div className="text-[11px] text-slate-400">Year-1 Total (AED)</div>
+                    <div className="text-[11px] text-slate-400">Year-1 Total (USD)</div>
                     <div className="text-sm font-mono font-semibold text-emerald-400">
-                      {jur.totalYear1Aed}
-                    </div>
-                  </div>
-                  <div className="text-right">
-                    <div className="text-[11px] text-slate-400">INR Equiv.</div>
-                    <div className="text-sm font-mono font-semibold text-white">
-                      {jur.totalYear1Inr}
+                      {jur.totalYear1Usd}
                     </div>
                   </div>
                 </div>
@@ -160,9 +154,9 @@ export default function DubaiFinancialSlides({
           </div>
         )}
 
-        {dubaiTab === 'compliance' && (
+        {entityTab === 'compliance' && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {UAE_COMPLIANCE_PILLARS.map((item) => (
+            {US_COMPLIANCE_PILLARS.map((item) => (
               <div
                 key={item.authority}
                 className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-5 space-y-2.5"
@@ -177,7 +171,7 @@ export default function DubaiFinancialSlides({
                 <p className="text-xs text-slate-300 leading-relaxed">{item.scope}</p>
                 <div className="pt-2 border-t border-white/10 flex items-center justify-between text-xs">
                   <span className="text-slate-400">Budgeted Compliance Cost</span>
-                  <span className="font-mono text-emerald-300">{item.estCostAed}</span>
+                  <span className="font-mono text-emerald-300">{item.estCostUsd}</span>
                 </div>
               </div>
             ))}
@@ -185,20 +179,20 @@ export default function DubaiFinancialSlides({
               <ShieldAlert className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
               <div>
                 <span className="font-semibold text-white">Strategic Compliance Advantage: </span>
-                Launching RAAVAN &amp; OneCode as B2B administrative RCM &amp; coding automation with mandatory Human-in-the-Loop sign-off keeps Phase-1 outside MOHAP Software-as-a-Medical-Device (SaMD) clinical clearance bottlenecks, enabling revenue generation within 45–60 days of Free Zone incorporation.
+                Launching RAAVAN &amp; OneCode as B2B administrative RCM &amp; coding automation with mandatory Human-in-the-Loop sign-off keeps Phase-1 outside FDA medical-device and clinical decision support oversight, so pilots can start soon after Delaware incorporation and BAA execution (company assumption: 45–60 days).
               </div>
             </div>
           </div>
         )}
 
-        {dubaiTab === 'pricing' && (
+        {entityTab === 'pricing' && (
           <div className="rounded-xl border border-white/10 bg-[#0D1520]/92 overflow-hidden">
             <div className="px-5 py-3.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-2">
               <span className="text-sm font-semibold text-white">
-                Dubai Commercial Pricing — Healthcare RCM, Cybersecurity &amp; Agentix One
+                US Commercial Pricing — Healthcare RCM, Cybersecurity &amp; Agentix One
               </span>
               <span className="text-xs font-mono text-emerald-300">
-                1 AED ≈ ₹22.8 INR · Blended 72% Gross Margin
+                Blended ~72% Gross Margin (projection)
               </span>
             </div>
             <div className="overflow-x-auto">
@@ -213,7 +207,7 @@ export default function DubaiFinancialSlides({
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/8 text-slate-200">
-                  {UAE_SERVICE_PRICING.map((row) => (
+                  {US_SERVICE_PRICING.map((row) => (
                     <tr key={row.service}>
                       <td className="py-3 px-4 font-semibold text-white">{row.service}</td>
                       <td className="py-3 px-4 text-slate-300">{row.target}</td>
@@ -231,38 +225,38 @@ export default function DubaiFinancialSlides({
     );
   }
 
-  // Chapter 09: Interactive Financial Data Visualization (Centered around ₹50L)
-  const ask = capitalState.askAmountInrLakhs;
+  // Chapter 09: Interactive Financial Data Visualization (Centered around $250K)
+  const ask = capitalState.askAmountUsdK;
   const weightSum =
-    capitalState.dubaiExpansionPct +
+    capitalState.usExpansionPct +
     capitalState.infrastructurePct +
     capitalState.operationalReservesPct;
 
-  const dubaiPct = Math.round((capitalState.dubaiExpansionPct / weightSum) * 100);
+  const usPct = Math.round((capitalState.usExpansionPct / weightSum) * 100);
   const infraPct = Math.round((capitalState.infrastructurePct / weightSum) * 100);
-  const reservePct = Math.max(0, 100 - dubaiPct - infraPct);
+  const reservePct = Math.max(0, 100 - usPct - infraPct);
 
-  const dubaiAmountL = Number(((ask * dubaiPct) / 100).toFixed(1));
-  const infraAmountL = Number(((ask * infraPct) / 100).toFixed(1));
-  const reserveAmountL = Number((ask - dubaiAmountL - infraAmountL).toFixed(1));
+  const usAmountK = Number(((ask * usPct) / 100).toFixed(1));
+  const infraAmountK = Number(((ask * infraPct) / 100).toFixed(1));
+  const reserveAmountK = Number((ask - usAmountK - infraAmountK).toFixed(1));
 
-  const scaleFactor = 0.65 + (ask / 50) * 0.35;
-  const runwayMonths = Math.round(10 + reserveAmountL / 3.8 + (ask / 50) * 3);
-  const breakEvenMonth = ask >= 75 ? 'Month 7–9' : ask >= 50 ? 'Month 9–11' : 'Month 11–14';
-  const paybackHorizon = ask >= 75 ? '12–16 Months' : ask >= 50 ? '14–20 Months' : '18–24 Months';
+  const scaleFactor = 0.65 + (ask / 250) * 0.35;
+  const runwayMonths = Math.round(10 + reserveAmountK / 19 + (ask / 250) * 3);
+  const breakEvenMonth = ask >= 375 ? 'Month 8–10' : ask >= 250 ? 'Month 9–12' : 'Month 11–14';
+  const paybackHorizon = ask >= 375 ? '15–20 Months' : ask >= 250 ? '18–24 Months' : '22–30 Months';
 
   const radius = 52;
   const circumference = 2 * Math.PI * radius;
-  const seg1Len = (dubaiPct / 100) * circumference;
+  const seg1Len = (usPct / 100) * circumference;
   const seg2Len = (infraPct / 100) * circumference;
   const seg3Len = (reservePct / 100) * circumference;
 
   const updateAsk = (val: number) => {
-    onUpdateCapital((prev) => ({ ...prev, askAmountInrLakhs: val }));
+    onUpdateCapital((prev) => ({ ...prev, askAmountUsdK: val }));
   };
 
   const updateWeight = (
-    key: 'dubaiExpansionPct' | 'infrastructurePct' | 'operationalReservesPct',
+    key: 'usExpansionPct' | 'infrastructurePct' | 'operationalReservesPct',
     val: number,
   ) => {
     onUpdateCapital((prev) => ({ ...prev, [key]: val }));
@@ -273,10 +267,10 @@ export default function DubaiFinancialSlides({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="text-xs text-slate-400">
-            UAE RCM Services Investment Ask · Interactive Capital &amp; Margin Model
+            US RCM Services Investment Ask · Interactive Capital &amp; Margin Model
           </div>
           <h2 className="mt-1 text-2xl sm:text-3xl font-semibold text-white">
-            ₹{ask} Lakhs Seed Ask — Dubai Expansion, Infrastructure &amp; Reserves
+            ${ask}K Seed Ask — US Expansion, Infrastructure &amp; Reserves
           </h2>
         </div>
 
@@ -292,7 +286,7 @@ export default function DubaiFinancialSlides({
                   : 'text-slate-300 hover:text-white'
               }`}
             >
-              ₹{preset}L{preset === 50 ? ' (Target)' : ''}
+              ${preset}K{preset === 250 ? ' (Target)' : ''}
             </button>
           ))}
         </div>
@@ -306,22 +300,22 @@ export default function DubaiFinancialSlides({
               Investment Amount &amp; Allocation Simulator
             </div>
             <span className="text-xs font-mono text-cyan-300">
-              ~AED {Math.round(ask * 4.38)}K (~${Math.round(ask * 1.19)}K)
+              Range $100K – $500K
             </span>
           </div>
 
           <label className="block space-y-1.5 text-xs">
             <div className="flex justify-between text-slate-300">
-              <span>Adjust Seed Investment (Centered at ₹50L)</span>
+              <span>Adjust Seed Investment (Centered at $250K)</span>
               <span className="font-mono text-emerald-400 font-semibold tabular-nums">
-                ₹{ask} Lakhs
+                ${ask}K
               </span>
             </div>
             <input
               type="range"
-              min={25}
-              max={100}
-              step={5}
+              min={100}
+              max={500}
+              step={25}
               value={ask}
               onChange={(e) => updateAsk(Number(e.target.value))}
               className="w-full accent-emerald-400"
@@ -372,7 +366,7 @@ export default function DubaiFinancialSlides({
               </svg>
               <div className="-mt-[92px] mb-[48px] text-center">
                 <div className="text-lg font-mono font-semibold text-white tabular-nums">
-                  ₹{ask}L
+                  ${ask}K
                 </div>
                 <div className="text-[10px] text-slate-400">Total Capital</div>
               </div>
@@ -381,9 +375,9 @@ export default function DubaiFinancialSlides({
             <div className="sm:col-span-7 space-y-3 text-xs">
               <div>
                 <div className="flex justify-between mb-1">
-                  <span className="font-medium text-emerald-300">1. Dubai Expansion</span>
+                  <span className="font-medium text-emerald-300">1. US Expansion</span>
                   <span className="font-mono text-white tabular-nums">
-                    ₹{dubaiAmountL}L ({dubaiPct}%)
+                    ${usAmountK}K ({usPct}%)
                   </span>
                 </div>
                 <input
@@ -391,12 +385,12 @@ export default function DubaiFinancialSlides({
                   min={20}
                   max={65}
                   step={1}
-                  value={capitalState.dubaiExpansionPct}
-                  onChange={(e) => updateWeight('dubaiExpansionPct', Number(e.target.value))}
+                  value={capitalState.usExpansionPct}
+                  onChange={(e) => updateWeight('usExpansionPct', Number(e.target.value))}
                   className="w-full accent-emerald-400"
                 />
                 <div className="text-[11px] text-slate-400">
-                  IFZA/DHCC setup, UAE visas, DHA/eClaimLink onboarding, Dubai sales &amp; pilots
+                  Delaware C-Corp setup, immigration counsel, clearinghouse/payer onboarding, US sales &amp; pilots
                 </div>
               </div>
 
@@ -404,7 +398,7 @@ export default function DubaiFinancialSlides({
                 <div className="flex justify-between mb-1">
                   <span className="font-medium text-cyan-300">2. Infrastructure</span>
                   <span className="font-mono text-white tabular-nums">
-                    ₹{infraAmountL}L ({infraPct}%)
+                    ${infraAmountK}K ({infraPct}%)
                   </span>
                 </div>
                 <input
@@ -417,15 +411,15 @@ export default function DubaiFinancialSlides({
                   className="w-full accent-cyan-400"
                 />
                 <div className="text-[11px] text-slate-400">
-                  UAE data-residency VPC, LLM/GPU compute, RAAVAN + OneCode &amp; CyberCop engineering
+                  US-region BAA-covered VPC, LLM/GPU compute, RAAVAN + OneCode &amp; CyberCop engineering
                 </div>
               </div>
 
               <div>
                 <div className="flex justify-between mb-1">
-                  <span className="font-medium text-amber-300">3. Operational Reserves</span>
+                  <span className="font-medium text-amber-300">3. Reserves</span>
                   <span className="font-mono text-white tabular-nums">
-                    ₹{reserveAmountL}L ({reservePct}%)
+                    ${reserveAmountK}K ({reservePct}%)
                   </span>
                 </div>
                 <input
@@ -438,7 +432,7 @@ export default function DubaiFinancialSlides({
                   className="w-full accent-amber-400"
                 />
                 <div className="text-[11px] text-slate-400">
-                  Working capital buffer, legal/PDPL DPO audit &amp; runway protection
+                  Working capital buffer, HIPAA/SOC 2 readiness, legal &amp; runway protection
                 </div>
               </div>
             </div>
@@ -450,16 +444,16 @@ export default function DubaiFinancialSlides({
             <div className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-3">
               <div className="text-[11px] text-slate-400">Gross Margin</div>
               <div className="mt-1 text-lg font-mono font-semibold text-emerald-400 tabular-nums">
-                72% – 77%
+                70% – 75%
               </div>
-              <div className="text-[10px] text-slate-400">RCM SaaS + AI</div>
+              <div className="text-[10px] text-slate-400">RCM SaaS + AI (projection)</div>
             </div>
             <div className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-3">
               <div className="text-[11px] text-slate-400">Y3 EBITDA Margin</div>
               <div className="mt-1 text-lg font-mono font-semibold text-cyan-300 tabular-nums">
-                48.0%
+                42%
               </div>
-              <div className="text-[10px] text-slate-400">India-UAE leverage</div>
+              <div className="text-[10px] text-slate-400">$1.1M / $2.6M, India leverage</div>
             </div>
             <div className="rounded-xl border border-white/10 bg-[#0D1520]/90 p-3">
               <div className="text-[11px] text-slate-400">Break-Even</div>
@@ -481,10 +475,10 @@ export default function DubaiFinancialSlides({
             <div className="px-4 py-3 border-b border-white/10 flex items-center justify-between">
               <span className="text-sm font-semibold text-white flex items-center gap-2">
                 <Layers className="w-4 h-4 text-cyan-400" />
-                36-Month UAE RCM Revenue &amp; Margin Forecast (₹ Lakhs)
+                36-Month US RCM Revenue &amp; Margin Forecast ($K)
               </span>
               <span className="text-[11px] font-mono text-emerald-300">
-                Scaled to ₹{ask}L
+                Scaled to ${ask}K
               </span>
             </div>
             <div className="overflow-x-auto">
@@ -492,7 +486,7 @@ export default function DubaiFinancialSlides({
                 <thead className="bg-[#06090F]/80 text-slate-400 border-b border-white/10">
                   <tr>
                     <th className="py-2.5 px-3 font-medium">Horizon</th>
-                    <th className="py-2.5 px-3 font-medium">Clinics / SMEs</th>
+                    <th className="py-2.5 px-3 font-medium">US Groups / SMEs</th>
                     <th className="py-2.5 px-3 font-medium">Revenue</th>
                     <th className="py-2.5 px-3 font-medium">Op Cost</th>
                     <th className="py-2.5 px-3 font-medium">EBITDA / Margin</th>
@@ -500,11 +494,11 @@ export default function DubaiFinancialSlides({
                 </thead>
                 <tbody className="divide-y divide-white/8 font-mono tabular-nums">
                   {FINANCIAL_PROJECTIONS_BASE.map((row) => {
-                    const rev = Math.round(row.revenueInrL * scaleFactor);
-                    const opCost = Math.round(row.opCostInrL * (0.78 + (ask / 50) * 0.22));
+                    const rev = Math.round(row.revenueUsdK * scaleFactor);
+                    const opCost = Math.round(row.opCostUsdK * (0.78 + (ask / 250) * 0.22));
                     const ebitda = rev - opCost;
                     const ebitdaMargin = rev > 0 ? Math.round((ebitda / rev) * 100) : 0;
-                    const clinics = Math.round(row.uaeClinics * scaleFactor);
+                    const groups = Math.round(row.usGroups * scaleFactor);
                     const smes = Math.round(row.agentixMerchants * scaleFactor);
 
                     return (
@@ -513,16 +507,16 @@ export default function DubaiFinancialSlides({
                           {row.period}
                         </td>
                         <td className="py-2.5 px-3 text-slate-300">
-                          {clinics} / {smes}
+                          {groups} / {smes}
                         </td>
-                        <td className="py-2.5 px-3 text-cyan-300">₹{rev}L</td>
-                        <td className="py-2.5 px-3 text-slate-300">₹{opCost}L</td>
+                        <td className="py-2.5 px-3 text-cyan-300">${rev}K</td>
+                        <td className="py-2.5 px-3 text-slate-300">${opCost}K</td>
                         <td
                           className={`py-2.5 px-3 font-semibold ${
                             ebitda >= 0 ? 'text-emerald-400' : 'text-amber-300'
                           }`}
                         >
-                          {ebitda >= 0 ? `+₹${ebitda}L` : `-₹${Math.abs(ebitda)}L`} ({ebitdaMargin}%)
+                          {ebitda >= 0 ? `+$${ebitda}K` : `-$${Math.abs(ebitda)}K`} ({ebitdaMargin}%)
                         </td>
                       </tr>
                     );
@@ -534,10 +528,10 @@ export default function DubaiFinancialSlides({
 
           <div className="rounded-lg bg-[#06090F]/85 border border-white/10 p-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
             <span>
-              Basis: AED 5,500/mo avg clinic RCM retainer + 72%–77% gross margin via India AI delivery.
+              Basis: $4.5K–$7.5K/mo RAAVAN Core retainers + 70%–75% projected gross margin via India AI delivery. All figures are company projections.
             </span>
             <a
-              href={DATA_SOURCES[0].url}
+              href={DATA_SOURCES.find((s) => s.id === 'gvr-us-rcm')?.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-cyan-300 hover:underline"

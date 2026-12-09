@@ -9,9 +9,9 @@ export type OrgLogoKey =
   | 'nvidia'
   | 'zoho'
   | 'ima'
-  | 'dha'
-  | 'doh'
-  | 'mohap'
+  | 'cms'
+  | 'hhs'
+  | 'fda'
   | 'tn-forest';
 
 interface OrgLogoProps {
@@ -71,21 +71,21 @@ const ORG_META: Record<
     bg: '#101F1B',
     accent: '#10B981',
   },
-  dha: {
-    name: 'Dubai Health Authority',
-    sub: 'eClaimLink & NABIDH',
+  cms: {
+    name: 'CMS',
+    sub: 'Centers for Medicare & Medicaid Services',
     bg: '#0E2019',
     accent: '#10B981',
   },
-  doh: {
-    name: 'DoH Abu Dhabi',
-    sub: 'ADHICS V2 & NESA',
+  hhs: {
+    name: 'HHS / OCR',
+    sub: 'HIPAA Security & Privacy',
     bg: '#0E1B28',
     accent: '#60A5FA',
   },
-  mohap: {
-    name: 'MoHAP UAE',
-    sub: 'UAE AI 2031 Health Strategy',
+  fda: {
+    name: 'FDA',
+    sub: 'AI/ML-Enabled Device Oversight',
     bg: '#1D1810',
     accent: '#F59E0B',
   },
@@ -169,7 +169,7 @@ function renderEmblemSvg(org: OrgLogoKey) {
           <path d="M13 13 C23 14 13 19 22 21 C14 23 17 26 18 27" fill="none" stroke="#10B981" strokeWidth="1.8" strokeLinecap="round" />
         </svg>
       );
-    case 'dha':
+    case 'cms':
       return (
         <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0" aria-hidden="true">
           <rect width="36" height="36" rx="8" fill="#0A1E17" stroke="#10B981" strokeOpacity="0.6" />
@@ -177,7 +177,7 @@ function renderEmblemSvg(org: OrgLogoKey) {
           <path d="M14 18 H22 M18 14 V22" stroke="#34D399" strokeWidth="2.2" strokeLinecap="round" />
         </svg>
       );
-    case 'doh':
+    case 'hhs':
       return (
         <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0" aria-hidden="true">
           <rect width="36" height="36" rx="8" fill="#0A1826" stroke="#60A5FA" strokeOpacity="0.6" />
@@ -185,7 +185,7 @@ function renderEmblemSvg(org: OrgLogoKey) {
           <circle cx="18" cy="18" r="3" fill="#22D3EE" />
         </svg>
       );
-    case 'mohap':
+    case 'fda':
       return (
         <svg viewBox="0 0 36 36" className="w-7 h-7 shrink-0" aria-hidden="true">
           <rect width="36" height="36" rx="8" fill="#1C160C" stroke="#F59E0B" strokeOpacity="0.55" />

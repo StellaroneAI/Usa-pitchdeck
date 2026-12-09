@@ -4,9 +4,9 @@ export type ChapterId =
   | 'team'
   | 'focus'
   | 'products'
-  | 'uae-market'
+  | 'us-market'
   | 'rcm-cyber'
-  | 'dubai-compliance'
+  | 'us-compliance'
   | 'fund-ask'
   | 'terms-legal'
   | 'closing';
@@ -14,7 +14,7 @@ export type ChapterId =
 export interface ChapterMeta {
   id: ChapterId;
   index: string;
-  navGroup: 'Overview' | 'Team' | 'Products' | 'UAE Market' | 'Financials' | 'Terms';
+  navGroup: 'Overview' | 'Team' | 'Products' | 'US Market' | 'Financials' | 'Terms';
   shortLabel: string;
   title: string;
   subtitle: string;
@@ -23,9 +23,9 @@ export interface ChapterMeta {
     | 'founders'
     | 'layers'
     | 'exploded'
-    | 'uae-bridge'
+    | 'us-bridge'
     | 'gtm'
-    | 'dubai'
+    | 'us-setup'
     | 'capital'
     | 'terms'
     | 'closing';
@@ -42,7 +42,7 @@ export const CHAPTERS: ChapterMeta[] = [
     navGroup: 'Overview',
     shortLabel: 'Vision & Traction',
     title: 'StellarOne Health Technologies',
-    subtitle: 'UAE Healthcare RCM Agentic AI, Cybersecurity & Proven Execution Velocity',
+    subtitle: 'US Healthcare RCM Agentic AI, Cybersecurity & Proven Execution Velocity',
     sceneMode: 'core',
     cameraPreset: { pos: [0, 2.4, 9.2], target: [0, 0.4, 0] },
   },
@@ -72,7 +72,7 @@ export const CHAPTERS: ChapterMeta[] = [
     navGroup: 'Overview',
     shortLabel: 'Ecosystem Layers',
     title: 'Four Ecosystem Layers, One Shared Foundation',
-    subtitle: 'Cross-platform intelligence flywheel from UAE hospital RCM to merchant AI',
+    subtitle: 'Cross-platform intelligence flywheel from US provider RCM to merchant AI',
     sceneMode: 'layers',
     cameraPreset: { pos: [-4.6, 3.2, 8.2], target: [0, 0.4, 0] },
   },
@@ -87,42 +87,42 @@ export const CHAPTERS: ChapterMeta[] = [
     cameraPreset: { pos: [0.5, 4.2, 9.8], target: [0, 0.8, 0] },
   },
   {
-    id: 'uae-market',
+    id: 'us-market',
     index: '06',
-    navGroup: 'UAE Market',
-    shortLabel: 'UAE RCM & ROI',
-    title: 'Agentic AI for UAE Healthcare RCM Outsourcing',
-    subtitle: 'Verified Market Trajectory, TAM/SAM/SOM & Transparent Dubai Clinic ROI Simulator',
-    sceneMode: 'uae-bridge',
+    navGroup: 'US Market',
+    shortLabel: 'US RCM & ROI',
+    title: 'Agentic AI for US Healthcare RCM Outsourcing',
+    subtitle: 'Verified Market Trajectory, TAM/SAM/SOM & Transparent US Practice ROI Simulator',
+    sceneMode: 'us-bridge',
     cameraPreset: { pos: [5.5, 2.6, 6.8], target: [0.6, 0.5, 0] },
   },
   {
     id: 'rcm-cyber',
     index: '07',
-    navGroup: 'UAE Market',
+    navGroup: 'US Market',
     shortLabel: 'RCM & Cybersecurity',
-    title: 'UAE RCM & Healthcare Cybersecurity Services',
-    subtitle: 'How Agentic AI is surging across UAE RCM, ADHICS V2, NESA & Competitive Positioning',
+    title: 'US RCM & Healthcare Cybersecurity Services',
+    subtitle: 'Why payer denials and HIPAA cyber risk are driving Agentic AI adoption, plus Competitive Positioning',
     sceneMode: 'gtm',
     cameraPreset: { pos: [-5.2, 2.4, 7.2], target: [-0.4, 0.4, 0] },
   },
   {
-    id: 'dubai-compliance',
+    id: 'us-compliance',
     index: '08',
-    navGroup: 'UAE Market',
-    shortLabel: 'Dubai Setup & Pricing',
-    title: 'Dubai Registration, Compliance & Service Pricing',
-    subtitle: 'Jurisdiction comparison (IFZA/Dtec, DHCC, Mainland), NABIDH/eClaimLink & AI Pricing',
-    sceneMode: 'dubai',
+    navGroup: 'US Market',
+    shortLabel: 'US Setup & Pricing',
+    title: 'US Entity Setup, Compliance & Service Pricing',
+    subtitle: 'Entity options (Delaware C-Corp, LLC, state hub), HIPAA / HITRUST / CMS-0057-F & AI Pricing',
+    sceneMode: 'us-setup',
     cameraPreset: { pos: [3.4, 4.4, 7.6], target: [0, 0.5, 0] },
   },
   {
     id: 'fund-ask',
     index: '09',
     navGroup: 'Financials',
-    shortLabel: '₹50L Ask & Margins',
-    title: 'UAE RCM Services Investment Ask & Allocation Model',
-    subtitle: 'Interactive capital simulator centered at ₹50L across Dubai Expansion, Infrastructure & Reserves',
+    shortLabel: '$250K Ask & Margins',
+    title: 'US RCM Services Investment Ask & Allocation Model',
+    subtitle: 'Interactive capital simulator centered at $250K across US Expansion, Infrastructure & Reserves',
     sceneMode: 'capital',
     cameraPreset: { pos: [0, 3.6, 8.8], target: [0, 0.6, 0] },
   },
@@ -132,7 +132,7 @@ export const CHAPTERS: ChapterMeta[] = [
     navGroup: 'Terms',
     shortLabel: 'Partner vs Investor',
     title: 'Partner vs. Investor Benefits, Indicative Terms & ROI',
-    subtitle: 'Market-benchmarked seed terms with citations, 10%–20% partner track & legal safeguards',
+    subtitle: 'Market-benchmarked US seed terms with citations, 10%–20% partner track & legal safeguards',
     sceneMode: 'terms',
     cameraPreset: { pos: [-3.8, 3.0, 8.0], target: [0, 0.5, 0] },
   },
@@ -142,7 +142,7 @@ export const CHAPTERS: ChapterMeta[] = [
     navGroup: 'Terms',
     shortLabel: 'Closing',
     title: 'Partner With StellarOne Health Technologies',
-    subtitle: 'Visionary healthcare RCM & enterprise AI execution ready for Dubai deployment',
+    subtitle: 'Visionary healthcare RCM & enterprise AI execution ready for US deployment',
     sceneMode: 'closing',
     cameraPreset: { pos: [0, 2.2, 8.4], target: [0, 0.5, 0] },
   },
@@ -196,49 +196,74 @@ export const PORTFOLIO_CATALOGUE_PDF_URL =
 
 export const DATA_SOURCES = [
   {
-    id: 'gvr-me-rcm',
-    label: 'Grand View Research — Middle East RCM Market ($8.32B in 2024 → $21.68B by 2033, >11% CAGR)',
-    url: 'https://www.grandviewresearch.com/horizon/outlook/revenue-cycle-management-market/middle-east',
+    id: 'gvr-us-rcm',
+    label: 'Grand View Research — U.S. RCM Market ($172.24B in 2024 → $308.2B by 2030, 10.1% CAGR)',
+    url: 'https://www.grandviewresearch.com/industry-analysis/us-revenue-cycle-management-rcm-market',
   },
   {
-    id: 'imarc-mea-rcm',
-    label: 'IMARC Group — Middle East & Africa Healthcare RCM Market (11.15% CAGR)',
-    url: 'https://www.imarcgroup.com/middle-east-africa-revenue-cycle-management-market',
+    id: 'cms-nhe',
+    label: 'CMS National Health Expenditure Fact Sheet — $5.3T in 2024 (18.0% of GDP; 20.6% by 2034)',
+    url: 'https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet',
   },
   {
-    id: 'mohap-ai',
-    label: 'UAE MoHAP & HealthTech Asia — Agentic AI targeted across 50%+ of health operational workflows (UAE AI 2031)',
-    url: 'https://healthtechasia.co',
+    id: 'kff-ma-pa',
+    label: 'KFF — Medicare Advantage 2024: 4.1M of ~53M prior auth requests denied (7.7%); 80.7% of appeals overturned',
+    url: 'https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/',
   },
   {
-    id: 'doh-adhics',
-    label: 'Abu Dhabi DoH — ADHICS V2 Cyber Standard (Aug 2024) & Responsible AI Framework',
-    url: 'https://www.doh.gov.ae/',
+    id: 'hhs-hipaa-nprm',
+    label: 'HHS OCR — HIPAA Security Rule NPRM (Dec 27, 2024): mandatory encryption, MFA, asset inventory & annual audits',
+    url: 'https://www.hhs.gov/hipaa/for-professionals/security/hipaa-security-rule-nprm/index.html',
   },
   {
-    id: 'dha-eclaimlink',
-    label: 'Dubai Health Authority (DHA) — eClaimLink Claims Portal & NABIDH HIE Standards',
-    url: 'https://www.eclaimlink.ae/',
+    id: 'cms-0057f',
+    label: 'CMS — Interoperability & Prior Authorization Final Rule (CMS-0057-F): 72-hr / 7-day decisions, FHIR APIs by Jan 2027',
+    url: 'https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/policies-regulations/cms-interoperability-prior-authorization-final-rule-cms-0057-f',
   },
   {
-    id: 'uae-pdpl',
-    label: 'UAE Federal Decree-Law No. 45 of 2021 — Personal Data Protection Law (Health Data Residency)',
-    url: 'https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws',
+    id: 'ibm-breach',
+    label: 'IBM Cost of a Data Breach Report 2025 — healthcare $7.42M average (costliest industry); US average $10.22M',
+    url: 'https://www.ibm.com/reports/data-breach',
+  },
+  {
+    id: 'caqh-index',
+    label: 'CAQH Index 2024 — $20B annual administrative savings opportunity from further automation',
+    url: 'https://www.caqh.org/explorations/caqh-index',
+  },
+  {
+    id: 'ocr-2024-breaches',
+    label: 'HHS OCR 2024 Report to Congress — 663 large breaches, 242.9M individuals (Change Healthcare ≈ 192M)',
+    url: 'https://www.hipaajournal.com/ocr-reports-congress-hipaa-compliance-data-breaches-2024/',
+  },
+  {
+    id: 'experian-denials',
+    label: 'Experian Health — State of Claims 2025: 11.8% all-payer initial denial rate in 2024 (up from 10.2% in 2020)',
+    url: 'https://www.experian.com/blogs/healthcare/healthcare-claim-denials-statistics-state-of-claims-report/',
+  },
+  {
+    id: 'bls-coders',
+    label: 'BLS OEWS (May 2024) — Medical Records Specialists, median annual wage ≈ $50K',
+    url: 'https://www.bls.gov/oes/current/oes292072.htm',
+  },
+  {
+    id: 'gvr-us-telehealth',
+    label: 'Grand View Research — U.S. Telehealth Market ($42.54B in 2024 → $150.13B by 2030, 23.8% CAGR)',
+    url: 'https://www.grandviewresearch.com/industry-analysis/us-telehealth-market',
   },
 ];
 
 export const DEAL_TERM_SOURCES = [
   {
-    label: 'Y Combinator Post-Money SAFE Standard (15%–20% discount, MFN & conversion benchmarks)',
+    label: 'Y Combinator Post-Money SAFE Standard (valuation cap, MFN & conversion mechanics)',
     url: 'https://www.ycombinator.com/documents',
   },
   {
-    label: 'Carta State of Pre-Seed & Seed Benchmarks (SAFE vs priced round dilution & caps)',
-    url: 'https://carta.com/data/',
+    label: 'Carta State of Private Markets Q3 2025 (median seed: $16M pre-money, ~$3.5M raised)',
+    url: 'https://carta.com/data/state-of-private-markets-q3-2025/',
   },
   {
-    label: '100X.VC / TreeLife — India iSAFE (CCPS) Seed Instrument Standard',
-    url: 'https://treelife.in/',
+    label: 'NVCA Model Legal Documents (1x non-participating preference, vesting & governance standards)',
+    url: 'https://nvca.org/model-legal-documents/',
   },
 ];
 
@@ -292,7 +317,7 @@ export const INSTITUTIONAL_BACKING = {
     {
       provider: 'AWS Activate',
       value: '$5,000',
-      detail: 'Production cloud hosting, HIPAA/PDPL-aligned VPC infrastructure',
+      detail: 'Production cloud hosting, HIPAA-eligible US-region VPC infrastructure (BAA-covered)',
     },
     {
       provider: 'NVIDIA GPU Credits',
@@ -319,7 +344,7 @@ export const FOUNDERS_DATA: FounderProfile[] = [
     bioLines: [
       'Brings 17 years of deep operational mastery in Healthcare Revenue Cycle Management and Business Intelligence.',
       'Serves as Client Service Management & Solutioning Architect bridging enterprise billing teams and automated workflows.',
-      'Leads hospital group relationships, SLA governance, and UAE healthcare RCM delivery architecture.',
+      'Leads hospital group relationships, SLA governance, and US healthcare RCM delivery architecture.',
     ],
   },
   {
@@ -343,7 +368,7 @@ export const FOUNDERS_DATA: FounderProfile[] = [
     bioLines: [
       'Serves as Director at StellarOne Health Technologies with core leadership focus on Human Resources (HR).',
       'Co-leads agentix.one as a Partner, driving merchant onboarding, client success, and operational scaling.',
-      'Oversees talent pipelines and cross-functional team readiness across India and upcoming UAE operations.',
+      'Oversees talent pipelines and cross-functional team readiness across India and upcoming US operations.',
     ],
   },
   {
@@ -437,25 +462,25 @@ export const PRODUCTS_DATA: ProductItem[] = [
   {
     id: 'raavan',
     name: 'RAAVAN',
-    tagline: 'US & UAE Healthcare RCM AI Agent',
+    tagline: 'US Healthcare RCM AI Agent',
     layer: 'Enterprise & Clinical AI',
     accentHex: '#10B981',
     overview:
       'Autonomous multi-agent Revenue Cycle Management workforce built on stellaragents.in for healthcare providers, clinics, and billing teams.',
     capabilities: [
-      'Claim scrubbing & pre-submission payer validation (eClaimLink / US clearinghouses)',
+      'Claim scrubbing & pre-submission payer validation (X12 837/835 via US clearinghouses)',
       'ICD-10 / CPT coding audits aligned with payer rules',
       'Payer denial root-cause analysis',
       'Formal appeal generation with mandatory Human-in-the-Loop (HITL) sign-off',
     ],
-    currentStage: 'Active Commercial Benchmark · UAE Adaptation Ready',
+    currentStage: 'Active Commercial Benchmark · US Adaptation Ready',
     stagePercent: 90,
-    marketOpportunity: 'Middle East RCM: $8.32B (2024) → $21.68B (2033) · UAE RCM: $528M → $880M+ (2030)',
+    marketOpportunity: 'US RCM: $172.24B (2024) → $308.2B (2030, 10.1% CAGR) · Outsourced share ≈ $50B (2024)',
     roiSummary:
-      'PDF 20-FTE Benchmark ($30K/FTE = $600K baseline): 40% effort automated ($240K saved) + $150K denial recovery/yr vs $180K Y1 ($120K renewal) = 117% Y1 ROI · 5.5 mo payback · $750K 3-yr net gain (179% ROI)',
-    audienceAndRegion: 'US & UAE hospitals, specialty physician groups, clinic chains & RCM BPOs',
-    etaLaunch: 'Q2 2026 UAE Commercial Rollout',
-    fundAlignmentNote: 'Core Anchor of the ₹50L UAE RCM Expansion Fund.',
+      '20-FTE Benchmark (re-based on BLS wages, ~$65K loaded/FTE = $1.3M baseline): 40% effort automated ($520K saved) + $150K denial recovery/yr vs $180K Y1 ($120K renewal) = 272% Y1 ROI · 3.2 mo payback · $1.59M 3-yr net gain (379% ROI)',
+    audienceAndRegion: 'US hospitals, specialty physician groups, clinic chains & RCM BPOs',
+    etaLaunch: 'Q2 2027 US Commercial Pilots',
+    fundAlignmentNote: 'Core Anchor of the $250K US RCM Expansion Fund.',
   },
   {
     id: 'onecode',
@@ -473,13 +498,13 @@ export const PRODUCTS_DATA: ProductItem[] = [
     ],
     currentStage: 'V1 Ready to Deploy',
     stagePercent: 92,
-    marketOpportunity: 'Bundled core component of the $528M → $880M+ UAE Healthcare RCM Automation market',
+    marketOpportunity: 'Bundled core component of the $172B → $308B US RCM market (Grand View Research)',
     roiSummary:
       'Feeds clean, audit-ready claims directly into RAAVAN workflows (no standalone figures added beyond official product catalogue)',
-    audienceAndRegion: 'Hospitals, specialty physician groups, medical billing companies & RCM BPOs (UAE & US)',
-    etaLaunch: 'V1 Ready to Deploy (Bundled with RAAVAN UAE)',
+    audienceAndRegion: 'Hospitals, specialty physician groups, medical billing companies & RCM BPOs (US)',
+    etaLaunch: 'V1 Ready to Deploy (Bundled with RAAVAN US)',
     fundAlignmentNote:
-      'Deployed alongside RAAVAN inside the ₹50L Dubai AI & RCM fund (while PALAI remains ring-fenced separately).',
+      'Deployed alongside RAAVAN inside the $250K US AI & RCM fund (while PALAI remains ring-fenced separately).',
   },
   {
     id: 'agentix-one',
@@ -493,15 +518,15 @@ export const PRODUCTS_DATA: ProductItem[] = [
       'Autonomous customer triage, appointment booking & invoicing workflows',
       'Custom system & Zoho CRM integration services',
       'Guided onboarding with subscription + setup commercial model',
-      'Cross-sell vehicle for Dubai clinics, pharmacies & SMEs',
+      'Cross-sell vehicle for US independent practices, pharmacies & SMEs',
     ],
     currentStage: 'Live · 4 Current Clients · 1 Pipeline · 20 Shortlisted · 50+ Qualified',
     stagePercent: 95,
-    marketOpportunity: '$18B+ MENA & India SMB AI Automation & Managed Services Market',
+    marketOpportunity: '34.8M US small businesses (SBA Office of Advocacy, 2024) — independent practices & clinics are the wedge',
     roiSummary: 'Subscription + setup model with rapid SMB operational leverage',
-    audienceAndRegion: 'Clinics, medical centres, retail & service merchants · India & UAE',
-    etaLaunch: 'Live Now (UAE Merchant Pack Q2 2026)',
-    fundAlignmentNote: 'Co-deployed in Dubai as rapid-cashflow SME & clinic front-office AI.',
+    audienceAndRegion: 'Clinics, medical centres, retail & service merchants · India & US',
+    etaLaunch: 'Live Now (US Business Pack Q2 2027)',
+    fundAlignmentNote: 'Co-deployed in the US as rapid-cashflow SME & clinic front-office AI.',
   },
   {
     id: 't37-command',
@@ -541,11 +566,11 @@ export const PRODUCTS_DATA: ProductItem[] = [
     ],
     currentStage: 'Under Development',
     stagePercent: 55,
-    marketOpportunity: '$3.5B+ GCC & India Digital Outpatient & Telehealth Care Market',
+    marketOpportunity: 'US Telehealth: $42.54B (2024) → $150.13B (2030, 23.8% CAGR · Grand View Research)',
     roiSummary: 'Streamlines remote clinical intake and post-visit continuity',
     audienceAndRegion: 'Patients, rural & urban clinics, tele-consultation networks · iOS, Android & Web',
     etaLaunch: 'Under Development [Target ETA To Be Confirmed]',
-    fundAlignmentNote: 'Phase-2 UAE clinical expansion subject to DHA telehealth permit.',
+    fundAlignmentNote: 'Phase-2 US clinical expansion subject to state telehealth licensure & HIPAA/FDA review.',
   },
   {
     id: 'oneup',
@@ -566,7 +591,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     roiSummary: 'Recurring B2C & corporate wellness cohort SaaS subscriptions',
     audienceAndRegion: 'Working professionals, corporate wellness cohorts & preventive health seekers',
     etaLaunch: 'Imminent Play Store & App Store Release',
-    fundAlignmentNote: 'Independent wellness app; cross-marketed to UAE corporate cohorts.',
+    fundAlignmentNote: 'Independent wellness app; cross-marketed to US employer wellness cohorts.',
   },
   {
     id: 'onehd',
@@ -587,7 +612,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     roiSummary: 'High-retention consumer productivity subscription model',
     audienceAndRegion: 'Neurodivergent professionals, creators, students & adults · Global',
     etaLaunch: 'Prototype Stage [ETA To Be Confirmed]',
-    fundAlignmentNote: 'Built on shared behavioral coaching engine; outside UAE RCM capex.',
+    fundAlignmentNote: 'Built on shared behavioral coaching engine; outside US RCM capex.',
   },
   {
     id: 'oneed',
@@ -608,7 +633,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     roiSummary: 'B2B institutional & B2C annual licensing',
     audienceAndRegion: 'Schools, colleges, universities, coaching institutes & counseling cells',
     etaLaunch: '[ETA To Be Confirmed]',
-    fundAlignmentNote: 'Shared behavioral engine; separate from ₹50L UAE RCM budget.',
+    fundAlignmentNote: 'Shared behavioral engine; separate from the $250K US RCM budget.',
   },
   {
     id: 'ones',
@@ -629,7 +654,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     roiSummary: 'Privacy-first freemium & couple subscription model',
     audienceAndRegion: 'Adults & couples seeking evidence-based relationship literacy',
     etaLaunch: '[ETA To Be Confirmed]',
-    fundAlignmentNote: 'Separate consumer wellness track; outside ₹50L UAE RCM scope.',
+    fundAlignmentNote: 'Separate consumer wellness track; outside $250K US RCM scope.',
   },
   {
     id: 'palai',
@@ -648,248 +673,12 @@ export const PRODUCTS_DATA: ProductItem[] = [
     stagePercent: 60,
     marketOpportunity: '$180B+ Global Wellness Tourism & Medical Rehabilitation Sector',
     roiSummary: 'Hybrid revenue: residential suites, day programmes, OPD rehab & digital subscriptions',
-    audienceAndRegion: 'Preventive wellness seekers, chronic rehab guests · India & GCC Inbound',
+    audienceAndRegion: 'Preventive wellness seekers, chronic rehab guests · India & Global Inbound',
     etaLaunch: 'Govt Talks Active · Phased Sanctuary Rollout',
     fundAlignmentNote:
-      'Kept strictly separate from the ₹50L Dubai RCM AI fund; positioned for cross-referred UAE medical tourism.',
+      'Kept strictly separate from the $250K US RCM AI fund; positioned for cross-referred international medical tourism.',
   },
 ];
 
-export const UAE_RCM_MARKET_SERIES = [
-  { year: '2021', middleEastUsdB: 6.1, uaeRcmUsdM: 310, phase: 'Historical' },
-  { year: '2022', middleEastUsdB: 6.8, uaeRcmUsdM: 345, phase: 'Historical' },
-  { year: '2023', middleEastUsdB: 7.5, uaeRcmUsdM: 382, phase: 'Historical' },
-  { year: '2024', middleEastUsdB: 8.32, uaeRcmUsdM: 425, phase: 'Historical' },
-  { year: '2025', middleEastUsdB: 9.25, uaeRcmUsdM: 474, phase: 'Baseline' },
-  { year: '2026', middleEastUsdB: 10.3, uaeRcmUsdM: 528, phase: 'Current' },
-  { year: '2027', middleEastUsdB: 11.45, uaeRcmUsdM: 589, phase: 'Projected' },
-  { year: '2028', middleEastUsdB: 12.74, uaeRcmUsdM: 657, phase: 'Projected' },
-  { year: '2029', middleEastUsdB: 14.18, uaeRcmUsdM: 733, phase: 'Projected' },
-  { year: '2030', middleEastUsdB: 15.8, uaeRcmUsdM: 880, phase: 'Projected' },
-];
 
-export const DUBAI_JURISDICTIONS = [
-  {
-    name: 'General Free Zone (IFZA / Dtec)',
-    recommended: true,
-    fitFor: 'B2B Healthcare RCM SaaS, Agentic AI (RAAVAN / OneCode / Agentix One) & Cybersecurity Services',
-    registrationFeeAed: 'AED 3,000 – 5,000',
-    annualLicenseAed: 'AED 11,500 – 25,000',
-    officeDeskAed: 'AED 5,000 – 15,000 (Flexi-desk)',
-    visaSetupAed: 'AED 3,000 – 5,000',
-    totalYear1Aed: 'AED 22,500 – 40,000',
-    totalYear1Inr: '₹5.1L – ₹9.1L',
-    regulatoryNote: '100% foreign ownership, fastest 5–10 day incorporation. Ideal Phase-1 vehicle for B2B UAE RCM AI services.',
-  },
-  {
-    name: 'Dubai Healthcare City (DHCC)',
-    recommended: false,
-    fitFor: 'Dedicated healthcare ecosystem prestige, clinical research partnerships, hospital proximity',
-    registrationFeeAed: 'AED 5,050',
-    annualLicenseAed: 'AED 15,000 – 16,550',
-    officeDeskAed: 'AED 12,000 – 35,000+',
-    visaSetupAed: 'AED 3,500 – 5,500',
-    totalYear1Aed: 'AED 35,550 – 62,000+',
-    totalYear1Inr: '₹8.1L – ₹14.1L+',
-    regulatoryNote: 'Governed by DHCA/DHCR. Requires CPQ non-clinical or clinical operational permit if touching patient EMRs.',
-  },
-  {
-    name: 'Dubai Mainland (DET + DHA)',
-    recommended: false,
-    fitFor: 'Direct contracting with UAE public/government hospitals & regulated Telehealth/SaMD deployment',
-    registrationFeeAed: 'AED 3,000 – 7,000',
-    annualLicenseAed: 'AED 15,000 – 30,000',
-    officeDeskAed: 'AED 20,000+ (Ejari mandatory)',
-    visaSetupAed: 'AED 4,000 – 6,000',
-    totalYear1Aed: 'AED 45,000 – 75,000+',
-    totalYear1Inr: '₹10.3L – ₹17.1L+',
-    regulatoryNote: 'Mandatory DHA Health Regulation Sector approval for clinical software/telehealth (Easy Med Phase-2 expansion).',
-  },
-];
-
-export const UAE_COMPLIANCE_PILLARS = [
-  {
-    authority: 'UAE PDPL (Federal Decree-Law No. 45 of 2021)',
-    requirement: 'Health Data Classification & Residency',
-    scope: 'Health records are Sensitive Personal Data. Explicit patient consent + UAE-hosted VPC (AWS me-central-1 UAE / Azure UAE North) prevents cross-border penalty exposure.',
-    estCostAed: 'AED 8,000 – 18,000/yr (UAE Cloud VPC + DPO review)',
-  },
-  {
-    authority: 'DoH ADHICS V2 & NESA Information Assurance',
-    requirement: 'Healthcare Cybersecurity & Responsible AI',
-    scope: 'ADHICS V2 (effective Aug 2024) mandates continuous risk posture, MFA, audit logging & HITL AI governance for entities handling PHI and hospital billing streams.',
-    estCostAed: 'AED 10,000 – 18,000 (Zero-trust hardening & CyberCop audit)',
-  },
-  {
-    authority: 'DHA eClaimLink & NABIDH (Dubai)',
-    requirement: 'Electronic Claims & HIE Interoperability',
-    scope: 'Mandatory schema validation for Dubai claims (eClaimLink) and clinical record exchange (NABIDH). RAAVAN + OneCode pre-scrubbing plugs directly into clinic EMR exports.',
-    estCostAed: 'AED 10,000 – 20,000 (API middleware & certification)',
-  },
-  {
-    authority: 'MOHAP SaMD Boundary Governance',
-    requirement: 'Administrative AI vs. Medical Device Line',
-    scope: 'Positioning RAAVAN & OneCode strictly as Revenue Cycle & Coding Co-pilots with HITL sign-off avoids prolonged SaMD clinical device registration delays.',
-    estCostAed: 'AED 5,000 – 10,000 (Legal scope attestation)',
-  },
-];
-
-export const UAE_SERVICE_PRICING = [
-  {
-    service: 'RAAVAN UAE RCM Core',
-    target: 'Single-site Polyclinics & Dental/Derma Centers (5–20 doctors)',
-    setupFee: 'AED 7,500 (₹1.7L)',
-    monthlyFee: 'AED 4,500 – 7,500 / mo (₹1.0L – ₹1.7L)',
-    margin: '74% Gross Margin',
-  },
-  {
-    service: 'RAAVAN + OneCode Enterprise',
-    target: 'Multi-specialty Hospital Groups & RCM BPOs',
-    setupFee: 'AED 22,000 (₹5.0L)',
-    monthlyFee: 'AED 14,000 – 28,000 / mo or 1.8%–2.5% recovery share',
-    margin: '71% Gross Margin',
-  },
-  {
-    service: 'UAE Healthcare Cybersecurity & ADHICS/PDPL Readiness',
-    target: 'Dubai/Abu Dhabi Clinics & Health-Tech Operators',
-    setupFee: 'AED 12,000 – 25,000',
-    monthlyFee: 'AED 3,500 – 6,500 / mo continuous posture & SOC',
-    margin: '70% Gross Margin',
-  },
-  {
-    service: 'Agentix One UAE Business Pack',
-    target: 'SME Clinics, Pharmacies, Retail & Service Merchants',
-    setupFee: 'AED 3,500 (₹80K)',
-    monthlyFee: 'AED 1,499 – 3,200 / mo (₹34K – ₹73K)',
-    margin: '78% Gross Margin',
-  },
-];
-
-export const COMPETITOR_MATRIX = [
-  {
-    capability: 'Autonomous Multi-Agent Claim Scrubbing',
-    stellarOne: 'Full multi-agent graph (RAAVAN + OneCode)',
-    legacyBpo: 'Manual human queues',
-    erpAddons: 'Static rule templates',
-    genericAi: 'Single-prompt chat wrapper',
-  },
-  {
-    capability: 'UAE eClaimLink + ADHICS V2 / PDPL Hardening',
-    stellarOne: 'Native schema engine + CyberCop security checks',
-    legacyBpo: 'High coder attrition & manual risk',
-    erpAddons: 'Slow vendor patch cycles',
-    genericAi: 'No payer or UAE cyber compliance context',
-  },
-  {
-    capability: 'Denial Root-Cause & Appeal Drafting',
-    stellarOne: 'Automated appeal with HITL sign-off',
-    legacyBpo: 'Reactive, 15–30 day lag',
-    erpAddons: 'Reporting only, no drafting',
-    genericAi: 'Hallucination risk without citations',
-  },
-  {
-    capability: 'Payback Period & Cost Efficiency',
-    stellarOne: '5.5 months · 117% Year-1 ROI (PDF Benchmark)',
-    legacyBpo: 'High fixed FTE payroll',
-    erpAddons: '12–18 mo heavy IT capex',
-    genericAi: 'Unproven enterprise ROI',
-  },
-  {
-    capability: 'Adjacent SME Cross-Sell (agentix.one)',
-    stellarOne: 'Live front-desk & merchant AI included',
-    legacyBpo: 'None',
-    erpAddons: 'None',
-    genericAi: 'Fragmented point tools',
-  },
-];
-
-export const FINANCIAL_PROJECTIONS_BASE = [
-  {
-    period: 'Months 1–6 (UAE Setup & Anchor Pilots)',
-    uaeClinics: 4,
-    agentixMerchants: 8,
-    revenueInrL: 16,
-    opCostInrL: 24,
-    grossMarginPct: 68,
-  },
-  {
-    period: 'Months 7–12 (RCM Commercial Scaling)',
-    uaeClinics: 14,
-    agentixMerchants: 24,
-    revenueInrL: 64,
-    opCostInrL: 38,
-    grossMarginPct: 72,
-  },
-  {
-    period: 'Year 2 (Multi-Emirate & BPO Channel)',
-    uaeClinics: 38,
-    agentixMerchants: 65,
-    revenueInrL: 215,
-    opCostInrL: 118,
-    grossMarginPct: 75,
-  },
-  {
-    period: 'Year 3 (GCC Hub & Enterprise Scale)',
-    uaeClinics: 82,
-    agentixMerchants: 140,
-    revenueInrL: 490,
-    opCostInrL: 255,
-    grossMarginPct: 77,
-  },
-];
-
-export const PARTNER_VS_INVESTOR_ROWS = [
-  {
-    dimension: 'Primary Capital / Contribution',
-    investor: 'Financial Capital (₹25L–₹100L, centered at ₹50L Seed)',
-    partner: 'UAE Clinic/Hospital Introductions, Regional Channel Ops & Co-Deployment',
-  },
-  {
-    dimension: 'Agreement Structure',
-    investor: 'iSAFE (CCPS) or Priced Seed Equity (Indicative Standard)',
-    partner: 'Strategic UAE Channel & Revenue-Share Agreement (10%–20% Subject to Partnering)',
-  },
-  {
-    dimension: 'Primary Benefit Mechanism',
-    investor: '20% Conversion Discount · MFN Protection · Series A Pro-Rata Rights',
-    partner: '10%–20% Recurring Net-Margin Share on Sourced UAE RCM & Cyber Contracts',
-  },
-  {
-    dimension: 'Cash-Flow / ROI Timeline',
-    investor: '14–20 mo operational break-even; 3.5x–6x target multiple at 36–48 mo',
-    partner: 'Quarterly cash-flow distributions starting once UAE retainers go live',
-  },
-  {
-    dimension: 'Governance & IP Protection',
-    investor: '1x Non-Participating Liquidation Pref · 4-Yr Founder Vesting (1-Yr Cliff)',
-    partner: 'Source IP retained by StellarOne; mutually agreed territory SLA milestones',
-  },
-];
-
-export const INDICATIVE_INVESTOR_BENCHMARKS = [
-  {
-    term: 'Instrument & Legal Form',
-    benchmark: 'iSAFE (structured as CCPS) or Post-Money SAFE',
-    source: '100X.VC / Y Combinator Standard',
-  },
-  {
-    term: 'Conversion Discount Rate',
-    benchmark: '15% – 20% discount to next priced round (Indicative)',
-    source: 'YC SAFE & Carta Seed Benchmarks',
-  },
-  {
-    term: 'Indicative Seed Valuation Cap',
-    benchmark: '₹12 Cr – ₹18 Cr ($1.4M – $2.1M) for ₹50L Bridge (Indicative)',
-    source: 'Carta Pre-Seed/Seed AI SaaS Benchmarks',
-  },
-  {
-    term: 'Liquidation Preference',
-    benchmark: '1x Non-Participating Preference',
-    source: 'Standard Institutional Seed Term Sheet',
-  },
-  {
-    term: 'Founder Vesting & Governance',
-    benchmark: '4-Year Vesting with 1-Year Cliff + Quarterly MIS Reporting',
-    source: 'NVCA / Carta Seed Standards',
-  },
-];
+export * from './usMarketData';

@@ -38,9 +38,9 @@ export const CHAPTER_NARRATION_SCRIPTS: Record<
   Record<VoiceLanguage, string>
 > = {
   opening: {
-    en: 'StellarOne Health Technologies is scaling Agentic AI for UAE Healthcare Revenue Cycle Management and Cybersecurity, backed by Startup India DPIIT recognition, Y Combinator shortlisting, IIHMR and IIT Madras HTIC incubations, and 150,000 dollars in startup credit grants.',
-    ta: 'ஸ்டெல்லர் ஒன் ஹெல்த் டெக்னாலஜிஸ், துபாய் மற்றும் ஐக்கிய அரபு அமீரக சுகாதார ஆர்சிஎம் மற்றும் சைபர் பாதுகாப்பு சேவைகளுக்கான ஏஜென்டிக் ஏஐ தீர்வுகளை விரிவுபடுத்துகிறது. ஸ்டார்ட்அப் இந்தியா, ஒய் காம்பினேட்டர், ஐஐஎச்எம்ஆர் மற்றும் ஐஐடி மெட்ராஸ் எச்டிஐசி ஆதரவுடன் 1 லட்சத்து 50 ஆயிரம் டாலர் கிராண்ட் கிரெடிட்களைப் பெற்றுள்ளது.',
-    kn: 'ಸ್ಟೆಲ್ಲರ್‌ಒನ್ ಹೆಲ್ತ್ ಟೆಕ್ನಾಲಜೀಸ್ ಯುಎಇ ಆರೋಗ್ಯ ಆರ್‌ಸಿಎಂ ಮತ್ತು ಸೈಬರ್ ಭದ್ರತೆಗಾಗಿ ಏಜೆಂಟಿಕ್ ಎಐ ಸೇವೆಗಳನ್ನು ವಿಸ್ತರಿಸುತ್ತಿದೆ. ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಇಂಡಿಯಾ ಡಿಪಿಐಐಟಿ, ವೈ ಕಾಂಬಿನೇಟರ್, ಐಐಎಚ್‌ಎಂಆರ್ ಹಾಗೂ ಐಐಟಿ ಮದ್ರಾಸ್ ಎಚ್‌ಟಿಐಸಿ ಬೆಂಬಲದೊಂದಿಗೆ 1.5 ಲಕ್ಷ ಡಾಲರ್ ಕ್ರೆಡಿಟ್ ಗ್ರಾಂಟ್ ಹೊಂದಿದೆ.',
+    en: 'StellarOne Health Technologies is scaling Agentic AI for US Healthcare Revenue Cycle Management and Cybersecurity, backed by Startup India DPIIT recognition, Y Combinator shortlisting, IIHMR and IIT Madras HTIC incubations, and 150,000 dollars in startup credit grants.',
+    ta: 'ஸ்டெல்லர் ஒன் ஹெல்த் டெக்னாலஜிஸ், அமெரிக்க சுகாதார ஆர்சிஎம் மற்றும் சைபர் பாதுகாப்பு சேவைகளுக்கான ஏஜென்டிக் ஏஐ தீர்வுகளை விரிவுபடுத்துகிறது. ஸ்டார்ட்அப் இந்தியா, ஒய் காம்பினேட்டர், ஐஐஎச்எம்ஆர் மற்றும் ஐஐடி மெட்ராஸ் எச்டிஐசி ஆதரவுடன் 1 லட்சத்து 50 ஆயிரம் டாலர் கிராண்ட் கிரெடிட்களைப் பெற்றுள்ளது.',
+    kn: 'ಸ್ಟೆಲ್ಲರ್‌ಒನ್ ಹೆಲ್ತ್ ಟೆಕ್ನಾಲಜೀಸ್ ಅಮೆರಿಕದ ಆರೋಗ್ಯ ಆರ್‌ಸಿಎಂ ಮತ್ತು ಸೈಬರ್ ಭದ್ರತೆಗಾಗಿ ಏಜೆಂಟಿಕ್ ಎಐ ಸೇವೆಗಳನ್ನು ವಿಸ್ತರಿಸುತ್ತಿದೆ. ಸ್ಟಾರ್ಟ್‌ಅಪ್ ಇಂಡಿಯಾ ಡಿಪಿಐಐಟಿ, ವೈ ಕಾಂಬಿನೇಟರ್, ಐಐಎಚ್‌ಎಂಆರ್ ಹಾಗೂ ಐಐಟಿ ಮದ್ರಾಸ್ ಎಚ್‌ಟಿಐಸಿ ಬೆಂಬಲದೊಂದಿಗೆ 1.5 ಲಕ್ಷ ಡಾಲರ್ ಕ್ರೆಡಿಟ್ ಗ್ರಾಂಟ್ ಹೊಂದಿದೆ.',
   },
   founders: {
     en: 'Our five-member Board of Directors brings over 50 combined years across US and Indian healthcare RCM operations, Agentic AI architecture, human resources, process excellence, and quality control.',
@@ -58,39 +58,39 @@ export const CHAPTER_NARRATION_SCRIPTS: Record<
     kn: 'ಸ್ಟೆಲ್ಲರ್‌ಒನ್ ನಾಲ್ಕು ಸಮಗ್ರ ವಲಯಗಳಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ: ಕ್ಲಿನಿಕಲ್ ಆರ್‌ಸಿಎಂ ಎಐ, ಏಜೆಂಟಿಕ್ಸ್ ಒನ್ ವ್ಯಾಪಾರ ಎಐ, ವೆಲ್‌ನೆಸ್ ಆ್ಯಪ್‌ಗಳು, ಹಾಗೂ ಪಾಲೈ ಮತ್ತು ಟಿ37 ತುರ್ತು ಕಾರ್ಯಾಚರಣೆ ವ್ಯವಸ್ಥೆಗಳು.',
   },
   products: {
-    en: 'Our product suite spans RAAVAN with 117 percent Year-1 ROI, OneCode V1 ready to deploy, live Agentix One across 4 clients, the T37 Forest Department rescue command PWA, Easy Med, OneUp, OneHD, OneEd, OneS, and PALAI.',
-    ta: 'எங்கள் தயாரிப்புகளில் முதல் ஆண்டில் 117 சதவீதம் வருவாய் தரும் ராவண், தயார் நிலையில் உள்ள ஒன்கோட் வி1, 4 வாடிக்கையாளர்களுடன் செயல்படும் ஏஜென்டிக்ஸ் ஒன், மற்றும் வனத்துறை டி37 கமாண்ட் பிடபிள்யூஏ ஆகியவை அடங்கும்.',
-    kn: 'ನಮ್ಮ ಉತ್ಪನ್ನಗಳಲ್ಲಿ ಮೊದಲ ವರ್ಷವೇ ಶೇ.117 ಆದಾಯ ನೀಡುವ ರಾವಣ್, ಸಿದ್ಧವಾಗಿರುವ ಒನ್‌ಕೋಡ್ ವಿ1, 4 ಗ್ರಾಹಕರೊಂದಿಗೆ ಲೈವ್ ಆಗಿರುವ ಏಜೆಂಟಿಕ್ಸ್ ಒನ್, ಮತ್ತು ಅರಣ್ಯ ಇಲಾಖೆಯ ಟಿ37 ಕಮಾಂಡ್ ಪಿಡಬ್ಲ್ಯೂಎ ಸೇರಿವೆ.',
+    en: 'Our product suite spans RAAVAN with a 272 percent Year-1 ROI benchmark, OneCode V1 ready to deploy, live Agentix One across 4 clients, the T37 Forest Department rescue command PWA, Easy Med, OneUp, OneHD, OneEd, OneS, and PALAI.',
+    ta: 'எங்கள் தயாரிப்புகளில் முதல் ஆண்டில் 272 சதவீத ஆர்ஓஐ அளவீடு கொண்ட ராவண், தயார் நிலையில் உள்ள ஒன்கோட் வி1, 4 வாடிக்கையாளர்களுடன் செயல்படும் ஏஜென்டிக்ஸ் ஒன், மற்றும் வனத்துறை டி37 கமாண்ட் பிடபிள்யூஏ ஆகியவை அடங்கும்.',
+    kn: 'ನಮ್ಮ ಉತ್ಪನ್ನಗಳಲ್ಲಿ ಮೊದಲ ವರ್ಷದ ಶೇ.272 ಆರ್‌ಒಐ ಮಾನದಂಡ ಹೊಂದಿರುವ ರಾವಣ್, ಸಿದ್ಧವಾಗಿರುವ ಒನ್‌ಕೋಡ್ ವಿ1, 4 ಗ್ರಾಹಕರೊಂದಿಗೆ ಲೈವ್ ಆಗಿರುವ ಏಜೆಂಟಿಕ್ಸ್ ಒನ್, ಮತ್ತು ಅರಣ್ಯ ಇಲಾಖೆಯ ಟಿ37 ಕಮಾಂಡ್ ಪಿಡಬ್ಲ್ಯೂಎ ಸೇರಿವೆ.',
   },
-  'uae-market': {
-    en: 'The Middle East RCM market grows from 8.32 billion dollars in 2024 to 21.68 billion dollars by 2033. Our live Dubai clinic ROI simulator transparently calculates denial recovery and 40 percent FTE effort automation.',
-    ta: 'மத்திய கிழக்கு சுகாதார ஆர்சிஎம் சந்தை 2033க்குள் 21.68 பில்லியன் டாலராக வளர்கிறது. எங்கள் நேரடி துபாய் கிளினிக் ஆர்ஓஐ சிமுலேட்டர் கிளெய்ம் மறுப்பு மீட்பு மற்றும் 40 சதவீத பணிச்சுமை சேமிப்பை கணக்கிடுகிறது.',
-    kn: 'ಮಧ್ಯಪ್ರಾಚ್ಯ ಆರ್‌ಸಿಎಂ ಮಾರುಕಟ್ಟೆ 2033ರ ವೇಳೆಗೆ 21.68 ಬಿಲಿಯನ್ ಡಾಲರ್‌ಗೆ ಬೆಳೆಯಲಿದೆ. ನಮ್ಮ ದುಬೈ ಕ್ಲಿನಿಕ್ ಆರ್‌ಒಐ ಸಿಮ್ಯುಲೇಟರ್ ಕ್ಲೈಮ್ ವಸೂಲಾತಿ ಮತ್ತು ಶೇ.40 ಕಾರ್ಯಕ್ಷಮತೆ ಉಳಿತಾಯವನ್ನು ತೋರಿಸುತ್ತದೆ.',
+  'us-market': {
+    en: 'The US RCM market grows from 172 billion dollars in 2024 to 308 billion dollars by 2030, a 10.1 percent CAGR per Grand View Research. Our live ROI simulator, for a 20-FTE client, shows 40 percent effort automation plus denial recovery for a 272 percent Year-1 ROI and 3.2 month payback.',
+    ta: 'அமெரிக்க ஆர்சிஎம் சந்தை 2024இல் 172 பில்லியன் டாலரிலிருந்து 2030க்குள் 308 பில்லியன் டாலராக, 10.1 சதவீத ஆண்டு வளர்ச்சியுடன் உயர்கிறது. எங்கள் நேரடி ஆர்ஓஐ சிமுலேட்டர் 40 சதவீத பணிச்சுமை தானியக்கம் மற்றும் கிளெய்ம் மறுப்பு மீட்புடன் முதல் ஆண்டில் 272 சதவீத ஆர்ஓஐ காட்டுகிறது.',
+    kn: 'ಅಮೆರಿಕದ ಆರ್‌ಸಿಎಂ ಮಾರುಕಟ್ಟೆ 2024ರಲ್ಲಿ 172 ಬಿಲಿಯನ್ ಡಾಲರ್‌ನಿಂದ 2030ರ ವೇಳೆಗೆ 308 ಬಿಲಿಯನ್ ಡಾಲರ್‌ಗೆ, ಶೇ.10.1 ವಾರ್ಷಿಕ ಬೆಳವಣಿಗೆಯೊಂದಿಗೆ ಏರಲಿದೆ. ನಮ್ಮ ಲೈವ್ ಆರ್‌ಒಐ ಸಿಮ್ಯುಲೇಟರ್ ಶೇ.40 ಕಾರ್ಯ ಸ್ವಯಂಚಾಲನೆ ಮತ್ತು ಕ್ಲೈಮ್ ವಸೂಲಾತಿಯೊಂದಿಗೆ ಮೊದಲ ವರ್ಷ ಶೇ.272 ಆರ್‌ಒಐ ತೋರಿಸುತ್ತದೆ.',
   },
   'rcm-cyber': {
-    en: 'UAE mandates like MoHAP 50 percent Agentic AI adoption, DoH ADHICS V2 cybersecurity controls, NESA, and DHA eClaimLink create urgent demand for our bundled RAAVAN, OneCode, and CyberCop defense stack.',
-    ta: 'யுஏஇ சுகாதார அமைச்சகத்தின் 50 சதவீத ஏஜென்டிக் ஏஐ இலக்கு, ஏடிஹெச்ஐசிஎஸ் வி2 சைபர் பாதுகாப்பு மற்றும் இ-கிளெய்ம்லிங்க் விதிமுறைகள் எங்கள் ராவண், ஒன்கோட் மற்றும் சைபர்காப் சேவைகளுக்கு பெரும் தேவையை உருவாக்குகின்றன.',
-    kn: 'ಯುಎಇ ಆರೋಗ್ಯ ಸಚಿವಾಲಯದ ಶೇ.50 ಎಐ ಗುರಿ, ಎಡಿಹೆಚ್‌ಐಸಿಎಸ್ ವಿ2 ಸೈಬರ್ ಸುರಕ್ಷತೆ ಮತ್ತು ಇ-ಕ್ಲೈಮ್‌ಲಿಂಕ್ ನಿಯಮಗಳು ನಮ್ಮ ರಾವಣ್, ಒನ್‌ಕೋಡ್ ಹಾಗೂ ಸೈಬರ್‌ಕಾಪ್ ಸೇವೆಗಳಿಗೆ ಬಲವಾದ ಬೇಡಿಕೆ ತಂದಿವೆ.',
+    en: 'US mandates like CMS-0057-F prior authorization timelines and FHIR APIs, the proposed HIPAA Security Rule update requiring encryption and MFA, and an average 7.42 million dollar healthcare breach cost create urgent demand for our bundled RAAVAN, OneCode, and CyberCop defense stack.',
+    ta: 'சிஎம்எஸ்-0057-எஃப் முன் அனுமதி காலக்கெடு மற்றும் எஃப்எச்ஐஆர் ஏபிஐகள், என்கிரிப்ஷன் மற்றும் எம்எஃப்ஏ கோரும் ஹிபா பாதுகாப்பு விதி திருத்தம், சராசரி 7.42 மில்லியன் டாலர் சுகாதார தரவு மீறல் செலவு ஆகியவை எங்கள் ராவண், ஒன்கோட் மற்றும் சைபர்காப் சேவைகளுக்கு பெரும் தேவையை உருவாக்குகின்றன.',
+    kn: 'ಸಿಎಂಎಸ್-0057-ಎಫ್ ಪೂರ್ವಾನುಮತಿ ಸಮಯಮಿತಿ ಮತ್ತು ಎಫ್‌ಎಚ್‌ಐಆರ್ ಎಪಿಐಗಳು, ಎನ್‌ಕ್ರಿಪ್ಷನ್ ಮತ್ತು ಎಂಎಫ್‌ಎ ಕಡ್ಡಾಯಗೊಳಿಸುವ ಹಿಪಾ ಭದ್ರತಾ ನಿಯಮ ತಿದ್ದುಪಡಿ, ಸರಾಸರಿ 7.42 ಮಿಲಿಯನ್ ಡಾಲರ್ ಆರೋಗ್ಯ ಡೇಟಾ ಉಲ್ಲಂಘನೆ ವೆಚ್ಚ ನಮ್ಮ ರಾವಣ್, ಒನ್‌ಕೋಡ್ ಹಾಗೂ ಸೈಬರ್‌ಕಾಪ್ ಸೇವೆಗಳಿಗೆ ಬಲವಾದ ಬೇಡಿಕೆ ತಂದಿವೆ.',
   },
-  'dubai-compliance': {
-    en: 'Dubai Phase-1 expansion utilizes IFZA or Dtec Free Zone setup at roughly 22,500 to 40,000 dirhams alongside UAE PDPL health data residency, ADHICS cybersecurity hardening, and high-margin commercial retainers.',
-    ta: 'துபாய் முதல் கட்ட விரிவாக்கத்தில் ஐஎஃப்இசட்ஏ அல்லது டிடெக் ஃப்ரீ சோன் பதிவு, யுஏஇ பிடிபிஎல் தரவு பாதுகாப்பு மற்றும் 70 சதவீதத்திற்கும் அதிகமான லாப வரம்பு கொண்ட சேவை கட்டணங்கள் அடங்கும்.',
-    kn: 'ದುಬೈ ಮೊದಲ ಹಂತದ ವಿಸ್ತರಣೆಯು ಐಎಫ್‌ಝಡ್‌ಎ ಅಥವಾ ಡಿಟೆಕ್ ಫ್ರೀ ಝೋನ್ ನೋಂದಣಿ, ಯುಎಇ ಪಿಡಿಪಿಎಲ್ ಡೇಟಾ ಭದ್ರತೆ ಮತ್ತು ಶೇ.70ಕ್ಕೂ ಹೆಚ್ಚಿನ ಲಾಭಾಂಶದ ಸೇವಾ ದರಗಳನ್ನು ಒಳಗೊಂಡಿದೆ.',
+  'us-compliance': {
+    en: 'US Phase-1 expansion uses a Delaware C-Corp setup, HIPAA PHI safeguards with signed BAAs on US-region cloud, SOC 2 and HITRUST readiness, and high-margin commercial retainers.',
+    ta: 'அமெரிக்க முதல் கட்ட விரிவாக்கத்தில் டெலாவேர் சி-கார்ப் பதிவு, அமெரிக்க கிளவுடில் பிஏஏ உடன் ஹிபா பாதுகாப்பு, எஸ்ஓசி 2 மற்றும் எச்ஐடிஆர்யூஎஸ்டி தயார்நிலை, அதிக லாப வரம்பு கொண்ட சேவை கட்டணங்கள் அடங்கும்.',
+    kn: 'ಅಮೆರಿಕ ಮೊದಲ ಹಂತದ ವಿಸ್ತರಣೆಯು ಡೆಲಾವೇರ್ ಸಿ-ಕಾರ್ಪ್ ನೋಂದಣಿ, ಅಮೆರಿಕ ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಬಿಎಎ ಸಹಿತ ಹಿಪಾ ಸುರಕ್ಷತೆ, ಎಸ್‌ಒಸಿ 2 ಮತ್ತು ಎಚ್‌ಐಟಿಆರ್‌ಯುಎಸ್‌ಟಿ ಸಿದ್ಧತೆ ಹಾಗೂ ಹೆಚ್ಚಿನ ಲಾಭಾಂಶದ ಸೇವಾ ದರಗಳನ್ನು ಒಳಗೊಂಡಿದೆ.',
   },
   'fund-ask': {
-    en: 'We are raising 50 lakh rupees allocated across Dubai expansion, resilient UAE infrastructure, and operational reserves, multiplied by 150,000 dollars in non-dilutive AWS, NVIDIA GPU, and Zoho startup credits.',
-    ta: 'துபாய் விரிவாக்கம், கட்டமைப்பு மற்றும் செயல்பாட்டு இருப்புக்காக 50 லட்சம் ரூபாய் முதலீடு கோருகிறோம். இதனுடன் 1.5 லட்சம் டாலர் மதிப்புள்ள ஏடபிள்யூஎஸ், என்விடியா மற்றும் ஜோஹோ கிரெடிட்கள் செலவை வெகுவாகக் குறைக்கின்றன.',
-    kn: 'ದುಬೈ ವಿಸ್ತರಣೆ, ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ಕಾರ್ಯಾಚರಣೆ ಮೀಸಲಿಗಾಗಿ ನಾವು 50 ಲಕ್ಷ ರೂಪಾಯಿ ಹೂಡಿಕೆಯನ್ನು ಕೇಳುತ್ತಿದ್ದೇವೆ. ಇದಕ್ಕೆ ಪೂರಕವಾಗಿ 1.5 ಲಕ್ಷ ಡಾಲರ್ ಎಡಬ್ಲ್ಯೂಎಸ್, ಎನ್‌ವಿಡಿಯಾ ಮತ್ತು ಜೊಹೊ ಕ್ರೆಡಿಟ್‌ಗಳು ಬೆಂಬಲ ನೀಡುತ್ತವೆ.',
+    en: 'We are raising a 250 thousand dollar seed round, with a range of 100 to 500 thousand dollars, allocated across US expansion, resilient US-region infrastructure, and operational reserves, alongside 150,000 dollars in non-dilutive AWS, NVIDIA GPU, and Zoho startup credits.',
+    ta: 'அமெரிக்க விரிவாக்கம், அமெரிக்க கட்டமைப்பு மற்றும் செயல்பாட்டு இருப்புக்காக 250 ஆயிரம் டாலர் சீட் முதலீடு கோருகிறோம்; வரம்பு 100 முதல் 500 ஆயிரம் டாலர். இதனுடன் 1.5 லட்சம் டாலர் மதிப்புள்ள ஏடபிள்யூஎஸ், என்விடியா மற்றும் ஜோஹோ கிரெடிட்கள் உள்ளன.',
+    kn: 'ಅಮೆರಿಕ ವಿಸ್ತರಣೆ, ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ಕಾರ್ಯಾಚರಣೆ ಮೀಸಲಿಗಾಗಿ 250 ಸಾವಿರ ಡಾಲರ್ ಸೀಡ್ ಹೂಡಿಕೆಯನ್ನು ಕೇಳುತ್ತಿದ್ದೇವೆ; ವ್ಯಾಪ್ತಿ 100 ರಿಂದ 500 ಸಾವಿರ ಡಾಲರ್. ಇದಕ್ಕೆ ಪೂರಕವಾಗಿ 1.5 ಲಕ್ಷ ಡಾಲರ್ ಎಡಬ್ಲ್ಯೂಎಸ್, ಎನ್‌ವಿಡಿಯಾ ಮತ್ತು ಜೊಹೊ ಕ್ರೆಡಿಟ್‌ಗಳಿವೆ.',
   },
   'terms-legal': {
-    en: 'We offer two structured tracks: a seed investor instrument benchmarked to standard iSAFE and YC SAFE terms with 14 to 20 month operational ROI, and a 10 to 20 percent Strategic UAE Partner revenue-share track.',
-    ta: 'முதலீட்டாளர்களுக்கு சர்வதேச சேஃப் மற்றும் ஐசேஃப் தரநிலை ஒப்பந்தங்களும், யுஏஇ வணிக கூட்டாளர்களுக்கு ஒப்பந்தத்தின் அடிப்படையில் 10 முதல் 20 சதவீத வருவாய் பகிர்வு திட்டமும் வழங்கப்படுகிறது.',
-    kn: 'ಹೂಡಿಕೆದಾರರಿಗೆ ಅಂತಾರಾಷ್ಟ್ರೀಯ ಸೇಫ್ ಮತ್ತು ಐಸೇಫ್ ಮಾದರಿಯ ಒಪ್ಪಂದಗಳು ಹಾಗೂ ಯುಎಇ ತಂತ್ರಜ್ಞಾನ ಪಾಲುದಾರರಿಗೆ ಒಪ್ಪಂದದ ಪ್ರಕಾರ ಶೇ.10ರಿಂದ 20 ಆದಾಯ ಹಂಚಿಕೆ ಆಯ್ಕೆಗಳಿವೆ.',
+    en: 'We offer two structured tracks: a seed investor instrument benchmarked to standard YC SAFE terms, and a 10 to 20 percent Strategic US Partner revenue-share track for RCM BPOs and physician groups.',
+    ta: 'முதலீட்டாளர்களுக்கு தரநிலை ஒய்சி சேஃப் ஒப்பந்தங்களும், அமெரிக்க ஆர்சிஎம் மற்றும் மருத்துவர் குழு கூட்டாளர்களுக்கு 10 முதல் 20 சதவீத வருவாய் பகிர்வு திட்டமும் வழங்கப்படுகிறது.',
+    kn: 'ಹೂಡಿಕೆದಾರರಿಗೆ ಪ್ರಮಾಣಿತ ವೈಸಿ ಸೇಫ್ ಒಪ್ಪಂದಗಳು ಹಾಗೂ ಅಮೆರಿಕದ ಆರ್‌ಸಿಎಂ ಮತ್ತು ವೈದ್ಯರ ಗುಂಪು ಪಾಲುದಾರರಿಗೆ ಶೇ.10ರಿಂದ 20 ಆದಾಯ ಹಂಚಿಕೆ ಆಯ್ಕೆಗಳಿವೆ.',
   },
   closing: {
-    en: 'StellarOne Health Technologies is ready for Dubai scale. Reach leadership at connect at stellaragents dot in or sarath at stellaragents dot in to schedule a live RAAVAN and OneCode walkthrough.',
-    ta: 'ஸ்டெல்லர் ஒன் ஹெல்த் டெக்னாலஜிஸ் துபாய் விரிவாக்கத்திற்குத் தயாராக உள்ளது. நேரடி விளக்கத்திற்கு connect@stellaragents.in அல்லது sarath@stellaragents.in மின்னஞ்சலில் தொடர்பு கொள்ளவும்.',
-    kn: 'ಸ್ಟೆಲ್ಲರ್‌ಒನ್ ಹೆಲ್ತ್ ಟೆಕ್ನಾಲಜೀಸ್ ದುಬೈ ವಿಸ್ತರಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ. ನೇರ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ connect@stellaragents.in ಅಥವಾ sarath@stellaragents.in ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ.',
+    en: 'StellarOne Health Technologies is ready for US scale. Reach leadership at connect at stellaragents dot in or sarath at stellaragents dot in to schedule a live RAAVAN and OneCode walkthrough.',
+    ta: 'ஸ்டெல்லர் ஒன் ஹெல்த் டெக்னாலஜிஸ் அமெரிக்க விரிவாக்கத்திற்குத் தயாராக உள்ளது. நேரடி விளக்கத்திற்கு connect@stellaragents.in அல்லது sarath@stellaragents.in மின்னஞ்சலில் தொடர்பு கொள்ளவும்.',
+    kn: 'ಸ್ಟೆಲ್ಲರ್‌ಒನ್ ಹೆಲ್ತ್ ಟೆಕ್ನಾಲಜೀಸ್ ಅಮೆರಿಕ ವಿಸ್ತರಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ. ನೇರ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ connect@stellaragents.in ಅಥವಾ sarath@stellaragents.in ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ.',
   },
 };
 

@@ -17,13 +17,13 @@ import { OrgLogoTile } from '../OrgLogos';
 
 interface TermsClosingSlidesProps {
   chapterId: 'terms-legal' | 'closing';
-  askAmountInrLakhs: number;
+  askAmountUsdK: number;
   onJumpOverview?: () => void;
 }
 
 export default function TermsClosingSlides({
   chapterId,
-  askAmountInrLakhs,
+  askAmountUsdK,
   onJumpOverview,
 }: TermsClosingSlidesProps) {
   if (chapterId === 'terms-legal') {
@@ -32,7 +32,7 @@ export default function TermsClosingSlides({
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="text-xs text-slate-400">
-              UAE RCM Services Deal Structuring · Indicative Market Benchmarks &amp; Partner Terms
+              US RCM Services Deal Structuring · Indicative Market Benchmarks &amp; Partner Terms
             </div>
             <h2 className="mt-1 text-2xl sm:text-3xl font-semibold text-white">
               Partner vs. Investor Benefits, Indicative Terms &amp; Legal Clauses
@@ -65,7 +65,7 @@ export default function TermsClosingSlides({
                   <th className="py-2.5 px-4 font-semibold text-cyan-300">
                     <span className="inline-flex items-center gap-1.5">
                       <Handshake className="w-3.5 h-3.5" />
-                      UAE Strategic Partner Track
+                      US Strategic Partner Track
                     </span>
                   </th>
                 </tr>
@@ -135,11 +135,11 @@ export default function TermsClosingSlides({
                   10% – 20%
                 </div>
                 <div className="mt-0.5 text-xs text-amber-300">
-                  Subject to partnering terms &amp; UAE contract volume
+                  Subject to partnering terms &amp; US contract volume
                 </div>
               </div>
               <p className="text-xs text-slate-300 leading-relaxed">
-                Designed for UAE healthcare operators, medical directors, or channel partners facilitating clinic onboarding for RAAVAN, OneCode, and cybersecurity retainers.
+                Designed for US physician groups, RCM BPOs, or channel partners facilitating practice onboarding for RAAVAN, OneCode, and cybersecurity retainers.
               </p>
             </div>
 
@@ -149,7 +149,7 @@ export default function TermsClosingSlides({
                 Legal &amp; IP Safeguards
               </div>
               <div>
-                All RAAVAN, OneCode &amp; Agentix One core IP remains owned by StellarOne Health Technologies Pvt. Ltd.; UAE PDPL Law 45 &amp; ADHICS V2 indemnity baked into client MSAs.
+                All RAAVAN, OneCode &amp; Agentix One core IP remains owned by StellarOne Health Technologies Pvt. Ltd.; HIPAA BAA &amp; SOC 2 indemnity baked into client MSAs.
               </div>
             </div>
           </div>
@@ -164,18 +164,18 @@ export default function TermsClosingSlides({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-5">
           <div className="text-xs font-mono text-emerald-400">
-            Seed Round · UAE Healthcare RCM &amp; Agentic AI Expansion
+            Seed Round · US Healthcare RCM &amp; Agentic AI Expansion
           </div>
           <h2 className="text-3xl sm:text-5xl font-semibold text-white leading-[1.12]">
-            Not Just an Idea — Production-Ready Agentic AI Scaling to Dubai
+            Not Just an Idea — Production-Ready Agentic AI Scaling to the USA
           </h2>
           <p className="text-base text-slate-300 leading-relaxed max-w-2xl">
-            With V1 OneCode ready to deploy, RAAVAN delivering a 117% Year-1 ROI benchmark, agentix.one live across 4 clients with 50+ qualified leads, a newly signed clinic &amp; medical centre group, and rapid mission-critical delivery proven on the T37 Command PWA—your ₹{askAmountInrLakhs}L partnership accelerates our UAE RCM &amp; cybersecurity footprint.
+            With V1 OneCode ready to deploy, RAAVAN delivering a 272% Year-1 ROI benchmark, agentix.one live across 4 clients with 50+ qualified leads, a newly signed clinic &amp; medical centre group, and rapid mission-critical delivery proven on the T37 Command PWA—your ${askAmountUsdK}K partnership accelerates our US RCM &amp; cybersecurity footprint.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
-              href="mailto:connect@stellaragents.in,support@stellaragents.in?subject=StellarOne%20UAE%20RCM%20Seed%20Round%20Discussion"
+              href="mailto:connect@stellaragents.in,support@stellaragents.in?subject=StellarOne%20US%20RCM%20Seed%20Round%20Discussion"
               className="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-emerald-500 text-slate-950 font-semibold text-sm hover:bg-emerald-400 transition-colors"
             >
               <Mail className="w-4 h-4" />
@@ -236,7 +236,7 @@ export default function TermsClosingSlides({
             <div>
               <div className="text-xs text-slate-400">Operations Base</div>
               <div className="text-xs text-slate-200">
-                Chennai &amp; Bengaluru, India → Expanding to Dubai, UAE
+                Chennai &amp; Bengaluru, India → Expanding to the USA
               </div>
             </div>
           </div>
