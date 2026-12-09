@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #06090f;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom thin dark scrollbars for slide panels */
+.deck-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.deck-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+
+.deck-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 3px;
+}
+
+.deck-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.55);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* 2D animated backdrop (replaces the former WebGL stage) */
+#stage2d{position:fixed;inset:0;z-index:0;overflow:hidden;background:#06090f;pointer-events:none}
+#stage2d svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 20%,#000 70%);mask-image:linear-gradient(90deg,transparent 0,transparent 20%,#000 70%)}
+#stage2d .g{position:absolute;border-radius:50%;filter:blur(70px);opacity:.25;transform:translateZ(0)}
+#stage2d .g1{width:50vw;height:50vw;right:-10vw;top:-10vw;background:#0f5a4a}
+#stage2d .g2{width:40vw;height:40vw;right:0;bottom:-15vw;background:#1c3a6a}
+#stage2d .contours path{fill:none;stroke:#2f8f7a;stroke-width:1;opacity:.35}
+#stage2d .roaddim{fill:none;stroke:#34d399;stroke-width:10;opacity:.2}
+#stage2d .road{fill:none;stroke:#6ee7b7;stroke-width:3;}
+
+/* Readability pass: no dim greys on dark panels, larger small text */
+@layer utilities{
+  .text-slate-400{color:#cbd5e1!important}
+  .text-slate-500{color:#cbd5e1!important}
+  .text-slate-600{color:#cbd5e1!important}
+  .text-slate-300{color:#e2e8f0!important}
+  .text-xs{font-size:14px!important;line-height:1.5!important}
+  .text-\[11px\],.text-\[10px\],.text-\[9px\]{font-size:13px!important}
+  .text-sm{font-size:16px!important}
+}
+@media (min-width:1024px){main section{font-size:18px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.dark body, body{scroll-behavior:auto}
+@media (max-width:640px){header.sticky{gap:8px!important;padding-left:12px!important;padding-right:12px!important}header.sticky>button:first-child{font-size:15px!important}header.sticky button{font-size:13px!important;padding-left:10px!important;padding-right:10px!important}}
+/* keep the bottom control dock from covering slide text */
+main{padding-bottom:170px!important}
+@media (max-width:640px){main{padding-bottom:230px!important}}
+@media (max-width:640px){.bottom-4 .flex-wrap{flex-wrap:nowrap!important}}
+main > section{will-change:transform,opacity}
+
+/* ===== Trust palette (colour psychology): navy base · blue = navigation/info · emerald = growth/positive · gold = money/ask ===== */
+:root{
+  --bg:#0a1628; --bg-2:#0d1b2a; --panel:#0f1f33; --panel-2:#13263d;
+  --ink:#f1f5f9; --body:#cbd5e1;
+  --blue:#93c5fd; --blue-strong:#60a5fa;
+  --green:#6ee7b7; --green-strong:#34d399;
+  --gold:#fcd34d;
+  --border:rgba(147,197,253,.38);
+}
+html,body{background-color:var(--bg)!important;color:var(--ink)}
+#stage2d{background:var(--bg)}
+#stage2d .g1{background:#123a6b;opacity:.32}
+#stage2d .g2{background:#0f3a3a;opacity:.3}
+#stage2d .contours path{stroke:#2f5f9e;opacity:.4}
+#stage2d .roaddim{stroke:#3b82f6;opacity:.22}
+#stage2d .road{stroke:#93c5fd;}
+@layer utilities{
+  /* surfaces: solid navy panels */
+  .bg-\[\#06090F\],.bg-\[\#06090f\],.bg-\[\#070B13\],.bg-\[\#0B111C\],.bg-\[\#0D1520\],.bg-\[\#0A101B\],.bg-\[\#070C17\],.bg-slate-900,.bg-slate-950{background-color:var(--panel)!important}
+  header.sticky{background-color:rgba(10,22,40,.96)!important}
+  /* text */
+  h1,h2,h3{color:var(--ink)!important}
+  .text-slate-200,.text-slate-300,.text-slate-400{color:var(--body)!important}
+  /* blue = navigation / info */
+  .text-cyan-200,.text-cyan-300,.text-cyan-400,.text-sky-300,.text-blue-300,.text-blue-400,.text-indigo-300,.text-violet-300{color:var(--blue)!important}
+  /* emerald = growth / positive */
+  .text-emerald-200,.text-emerald-300,.text-emerald-400,.text-teal-300,.text-green-300,.text-green-400{color:var(--green)!important}
+  /* gold = money / ask */
+  .text-amber-200,.text-amber-300,.text-amber-400,.text-yellow-300{color:var(--gold)!important}
+  /* borders: clearly visible */
+  .border-white\/10,.border-white\/12,.border-white\/15{border-color:rgba(147,197,253,.3)!important}
+  .border-cyan-400\/70,.border-cyan-500\/25,.border-cyan-500\/30{border-color:rgba(147,197,253,.65)!important}
+  .border-emerald-400,.border-emerald-400\/50,.border-emerald-500\/25,.border-emerald-500\/30{border-color:rgba(52,211,153,.6)!important}
+  .border-amber-500\/25,.border-amber-500\/30,.border-amber-500\/40{border-color:rgba(252,211,77,.65)!important}
+  /* tags/chips: readable size and weight, no tight caps tracking */
+  [class*="rounded-full"][class*="text-"], .inline-flex[class*="border"][class*="px-2"]{font-size:max(14px,1em);font-weight:500}
+  .tracking-wider,.tracking-widest{letter-spacing:.04em!important}
+}
+@layer utilities{
+  /* ask / money figures → gold */
+  .border-cyan-400\/70 .tabular-nums, .border-cyan-400\/70.text-cyan-400{color:var(--gold)!important}
+  /* solid emerald buttons → deep navy text for 7:1+ */
+  .bg-emerald-500,.bg-emerald-400{background-color:var(--green-strong)!important;color:#06231a!important}
+  .text-slate-950,.text-slate-900{color:#06231a!important}
+}
+@layer utilities{
+  .from-sky-950\/55,.from-amber-950\/55,.from-emerald-950\/55,.from-cyan-950\/55,.from-indigo-950\/55{--tw-gradient-from:rgba(19,38,61,.9)!important}
+  [class*="bg-gradient-to-br"]{background-image:none!important;background-color:var(--panel-2)!important}
+}
+/* mouse interaction (desktop, fine pointer only) */
+.fx-hover{outline:1px solid rgba(147,197,253,.6);outline-offset:2px}
+/* ===== Trust palette (colour psychology): navy base · blue = navigation/info · emerald = growth/positive · gold = money/ask ===== */
+:root{
+  --bg:#0a1628; --bg-2:#0d1b2a; --panel:#0f1f33; --panel-2:#13263d;
+  --ink:#f1f5f9; --body:#cbd5e1;
+  --blue:#93c5fd; --blue-strong:#60a5fa;
+  --green:#6ee7b7; --green-strong:#34d399;
+  --gold:#fcd34d;
+  --border:rgba(147,197,253,.38);
+}
+html,body{background-color:var(--bg)!important;color:var(--ink)}
+#stage2d{background:var(--bg)}
+#stage2d .g1{background:#123a6b;opacity:.32}
+#stage2d .g2{background:#0f3a3a;opacity:.3}
+#stage2d .contours path{stroke:#2f5f9e;opacity:.4}
+#stage2d .roaddim{stroke:#3b82f6;opacity:.22}
+#stage2d .road{stroke:#93c5fd;}
+@layer utilities{
+  /* surfaces: solid navy panels */
+  .bg-\[\#06090F\],.bg-\[\#06090f\],.bg-\[\#070B13\],.bg-\[\#0B111C\],.bg-\[\#0D1520\],.bg-\[\#0A101B\],.bg-\[\#070C17\],.bg-slate-900,.bg-slate-950{background-color:var(--panel)!important}
+  header.sticky{background-color:rgba(10,22,40,.96)!important}
+  /* text */
+  h1,h2,h3{color:var(--ink)!important}
+  .text-slate-200,.text-slate-300,.text-slate-400{color:var(--body)!important}
+  /* blue = navigation / info */
+  .text-cyan-200,.text-cyan-300,.text-cyan-400,.text-sky-300,.text-blue-300,.text-blue-400,.text-indigo-300,.text-violet-300{color:var(--blue)!important}
+  /* emerald = growth / positive */
+  .text-emerald-200,.text-emerald-300,.text-emerald-400,.text-teal-300,.text-green-300,.text-green-400{color:var(--green)!important}
+  /* gold = money / ask */
+  .text-amber-200,.text-amber-300,.text-amber-400,.text-yellow-300{color:var(--gold)!important}
+  /* borders: clearly visible */
+  .border-white\/10,.border-white\/12,.border-white\/15{border-color:rgba(147,197,253,.3)!important}
+  .border-cyan-400\/70,.border-cyan-500\/25,.border-cyan-500\/30{border-color:rgba(147,197,253,.65)!important}
+  .border-emerald-400,.border-emerald-400\/50,.border-emerald-500\/25,.border-emerald-500\/30{border-color:rgba(52,211,153,.6)!important}
+  .border-amber-500\/25,.border-amber-500\/30,.border-amber-500\/40{border-color:rgba(252,211,77,.65)!important}
+  /* tags/chips: readable size and weight, no tight caps tracking */
+  [class*="rounded-full"][class*="text-"], .inline-flex[class*="border"][class*="px-2"]{font-size:max(14px,1em);font-weight:500}
+  .tracking-wider,.tracking-widest{letter-spacing:.04em!important}
+}
+@layer utilities{
+  /* ask / money figures → gold */
+  .border-cyan-400\/70 .tabular-nums, .border-cyan-400\/70.text-cyan-400{color:var(--gold)!important}
+  /* solid emerald buttons → deep navy text for 7:1+ */
+  .bg-emerald-500,.bg-emerald-400{background-color:var(--green-strong)!important;color:#06231a!important}
+  .text-slate-950,.text-slate-900{color:#06231a!important}
+}
+@layer utilities{
+  .from-sky-950\/55,.from-amber-950\/55,.from-emerald-950\/55,.from-cyan-950\/55,.from-indigo-950\/55{--tw-gradient-from:rgba(19,38,61,.9)!important}
+  [class*="bg-gradient-to-br"]{background-image:none!important;background-color:var(--panel-2)!important}
+}
+/* mouse interaction (desktop, fine pointer only) */
+.fx-hover{outline:1px solid rgba(147,197,253,.6);outline-offset:2px}
+/* normal system cursor */
+a,button,[role="button"]{cursor:pointer}
+.cursor-dot,.cursor-ring{display:none!important}
